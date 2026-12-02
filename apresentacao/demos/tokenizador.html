@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tokenizador — IA Generativa na Prática</title>
+<!-- Tokenizador real da OpenAI (codificação o200k_base, usada pelos modelos GPT-4o/5/6).
+     Roda inteiramente no navegador: NÃO precisa de internet.
+     Para Claude, Gemini e DeepSeek a contagem é uma ESTIMATIVA (cada um usa codificação própria). -->
+<script src="o200k.bundle.js"></script>
+<style>
+  :root{
+    --bg:#0f1220; --panel:#171a2b; --ink:#eef1ff; --muted:#9aa3c7;
+    --accent:#7c9cff; --line:#2a2f49;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.5 system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+  .wrap{max-width:980px;margin:0 auto;padding:28px 20px 60px}
+  h1{font-size:1.5rem;margin:0 0 4px}
+  .sub{color:var(--muted);margin:0 0 20px}
+  textarea{width:100%;min-height:120px;background:var(--panel);color:var(--ink);
+    border:1px solid var(--line);border-radius:12px;padding:14px;font-size:1.05rem;resize:vertical}
+  .row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+  button{background:var(--panel);color:var(--ink);border:1px solid var(--line);
+    border-radius:999px;padding:8px 14px;cursor:pointer;font-size:.9rem}
+  button:hover{border-color:var(--accent)}
+  .stats{display:flex;gap:26px;flex-wrap:wrap;margin:18px 0 8px}
+  .stat b{display:block;font-size:1.9rem;line-height:1}
+  .stat span{color:var(--muted);font-size:.85rem}
+  .toggles{display:flex;gap:18px;align-items:center;color:var(--muted);font-size:.9rem;margin:6px 0 16px}
+  #out{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;min-height:60px;line-height:2.1}
+  .tok{display:inline-block;border-radius:6px;padding:2px 3px;margin:1px 0;white-space:pre}
+  .tok .id{font-size:.62rem;color:var(--muted);display:none;margin-left:2px;vertical-align:top}
+  body.ids .tok .id{display:inline}
+  .ws{opacity:.0}
+  body.ws .tok .ws{opacity:.5}
+  .note{color:var(--muted);font-size:.82rem;margin-top:22px;border-top:1px solid var(--line);padding-top:14px}
+  code{background:#0a0d18;padding:1px 5px;border-radius:5px}
+</style>
+</head>
+<body class="ids">
+<div class="wrap">
+  <h1>Como a IA enxerga o seu texto</h1>
+  <p class="sub">O texto vira <b>tokens</b> — pedaços de palavra, cada um com um número (ID). O modelo só lê esses números.</p>
+
+  <textarea id="in" spellcheck="false">O paciente relatou cefaleia há três dias e recebeu paracetamol.</textarea>
+
+  <div class="row" id="examples">
+    <button data-ex="Otorrinolaringologista">Otorrinolaringologista</button>
+    <button data-ex="Prescrito paracetamol 750 mg de 6 em 6 horas.">Receita</button>
+    <button data-ex="computação quântica em São Paulo">acentos</button>
+    <button data-ex="12345678901234567890">números</button>
+    <button data-ex="pneumoultramicroscopicossilicovulcanoconiótico">palavra gigante</button>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b id="nTok">0</b><span>tokens</span></div>
+    <div class="stat"><b id="nChar">0</b><span>caracteres</span></div>
+    <div class="stat"><b id="nWord">0</b><span>palavras</span></div>
+    <div class="stat"><b id="ratio">0</b><span>caracteres por token</span></div>
+  </div>
+
+  <div class="toggles">
+    <label><input type="checkbox" id="tIds" checked> mostrar IDs</label>
+    <label><input type="checkbox" id="tWs"> mostrar espaços</label>
+  </div>
+
+  <div id="out"></div>
+
+  <p class="note">
+    Codificação <code>o200k_base</code>, a mesma dos modelos GPT-4o/5/6 da OpenAI — roda no seu navegador, sem internet.
+    Para Claude, Gemini e DeepSeek a contagem é parecida, mas <b>aproximada</b>: cada um tem a sua própria.
+    Versão online com mais modelos: <code>tiktokenizer.org</code>.
+  </p>
+</div>
+
+<script>
+const palette = ['#2d3a6b','#6b2d4a','#2d6b4f','#6b5a2d','#4a2d6b','#2d5a6b','#6b3a2d'];
+const inEl=document.getElementById('in'), outEl=document.getElementById('out');
+function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function render(){
+  const text=inEl.value;
+  let toks=[];
+  const api = (typeof TK!=='undefined' && TK.tokens) ? TK : (window.__tk && window.__tk.TK);
+  try{ toks = api.tokens(text); }
+  catch(e){ outEl.textContent='Erro ao carregar o tokenizador: '+e; return; }
+  document.getElementById('nTok').textContent=toks.length;
+  document.getElementById('nChar').textContent=[...text].length;
+  document.getElementById('nWord').textContent=(text.trim()?text.trim().split(/\s+/).length:0);
+  document.getElementById('ratio').textContent=toks.length?([...text].length/toks.length).toFixed(1):'0';
+  outEl.innerHTML = toks.map((t,i)=>{
+    const shown = esc(t.text).replace(/ /g,'<span class="ws">·</span>').replace(/\n/g,'<span class="ws">⏎</span><br>');
+    return `<span class="tok" style="background:${palette[i%palette.length]}">${shown}<span class="id">${t.id}</span></span>`;
+  }).join('');
+}
+document.querySelectorAll('#examples button').forEach(b=>b.onclick=()=>{inEl.value=b.dataset.ex;render()});
+document.getElementById('tIds').onchange=e=>document.body.classList.toggle('ids',e.target.checked);
+document.getElementById('tWs').onchange=e=>document.body.classList.toggle('ws',e.target.checked);
+inEl.addEventListener('input',render);
+render();
+</script>
+</body>
+</html>

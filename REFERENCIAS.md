@@ -49,6 +49,11 @@
 |---|---|---|---|---|---|---|---|---|
 | R01 | [karpathy/llm-council](https://github.com/karpathy/llm-council) | Andrej Karpathy | App web local que manda a mesma pergunta a vários modelos via OpenRouter, faz cada um avaliar as respostas dos outros de forma anônima e deixa um "presidente" redigir a resposta final. Exige chave paga do OpenRouter. | Alta | `notas/llm-council.md` | verificado (README) | Nota escrita | Ponte de "bajulação" para "agentes"; base da atividade do conselho manual |
 | R02 | [aiwithremy/claude-skills-llm-council](https://github.com/aiwithremy/claude-skills-llm-council) | Ole Lehmann (repositório de aiwithremy) | Skill para Claude Code e Claude (Cowork): cinco conselheiros com ângulos diferentes, revisão entre pares e veredito de um presidente. Roda tudo dentro do Claude. | Alta | `notas/llm-council.md` | verificado (README); SKILL.md pendente | Nota escrita | Demonstração ao vivo de skill + subagentes |
+| R03 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Dietrich Gebert | Plugin (MIT) que obriga o agente de programação a justificar cada linha antes de escrever; mede menos código, custo e tempo contra o mesmo agente sem a skill. Roda em ~20 agentes. | Média | `notas/skills-e-agentes.md` | verificado (README) | Nota escrita | Atividade de engenharia de software |
+| R04 | [lucasrosati/claude-code-memory-setup](https://github.com/lucasrosati/claude-code-memory-setup) | Lucas Rosati | Guia que liga o Claude Code a um cofre Obsidian (memória entre sessões) e ao Graphify (mapa do código). O README avisa que os ganhos de token divulgados são do autor e não reproduzíveis. | Média | `notas/skills-e-agentes.md` | verificado (README) | Nota escrita | Vitrine de memória persistente |
+| R05 | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | Jake Schincariol | Onze skills (MIT) que testam um negócio antes do lançamento: conselho, CFO, painel de 100 consumidores, preço, concorrentes. Sem API, sem instalar nada. | Média | `notas/skills-e-agentes.md` | verificado (README) | Nota escrita | Atividade opcional de negócio/papéis |
+| R06 | [0xSteph/pentest-ai-agents](https://github.com/0xSteph/pentest-ai-agents) | 0xSteph | 50 subagentes de teste de invasão para o Claude Code (MIT), com trava de escopo e aprovação de cada comando. **Sensível**: usar só como conceito, sem executar. | Baixa | `notas/skills-e-agentes.md` | verificado (README) | Nota escrita | Vitrine de segurança (não executar) |
+| R07 | [anthropics/healthcare](https://github.com/anthropics/healthcare) | Anthropic | Plugin oficial "Claude for Healthcare": skills (nota clínica, ICD-10-CM, protocolo de ensaio, FHIR) e conectores MCP (PubMed, ICD-10, registro de provedores, ensaios, cobertura Medicare). Conectores são dos EUA. | Alta | `notas/skills-e-agentes.md` | verificado (README) | Nota escrita | Âncora de saúde; MCP do PubMed ao vivo |
 
 ## 3. Sites e ferramentas
 
@@ -102,8 +107,11 @@ Lista inicial, localizada em 02/12. Nenhuma foi lida a fundo ainda.
 | P02 | Notas de leaderboards | Categorias, métricas e líderes de arena.ai e Scale em 02/12. | `notas/leaderboards.md` | feito |
 | P03 | Notas do LLM Council | Diferença entre o app do Karpathy e a skill; versão manual para sala. | `notas/llm-council.md` | feito |
 | P04 | Notas de tokenizadores | O que o tiktokenizer.org oferece; plano offline. | `notas/tokenizadores.md` | feito |
-| P05 | Script de separação | Gera um arquivo por vídeo a partir do JSON. | `scripts/separar_transcricoes.py` | feito, ainda não executado |
-| P06 | Relatório aprofundado | Para o João conferir o próprio conhecimento. | — | não iniciado |
-| P07 | Roteiro pessoal de fala | Guia do João durante a palestra. | — | não iniciado |
-| P08 | Apresentação | Slides com demonstração de tokens embutida. | — | não iniciado |
-| P09 | Atividades práticas | Roteiros que funcionem em qualquer IA gratuita. | — | não iniciado |
+| P05 | Script de separação | Gera um arquivo por vídeo a partir do JSON. | `scripts/separar_transcricoes.py` | feito e executado (20 transcrições) |
+| P06 | Notas de skills e agentes | ponytail, memory-setup, founder, pentest e saúde; atividade por categoria. | `notas/skills-e-agentes.md` | feito |
+| P07 | Proposta de estrutura | Roteiro teórico, atividades e decisões em aberto. | `roteiro/PROPOSTA.md` | feito (v1, a discutir) |
+| P08 | Relatório aprofundado | Para o João conferir o próprio conhecimento. | — | não iniciado |
+| P09 | Roteiro pessoal de fala | Guia do João durante a palestra. | — | não iniciado |
+| P10 | Apresentação | Slides com demonstração de tokens embutida. | — | não iniciado |
+| P11 | Fichas das atividades | Uma ficha por atividade, para quem conduz (dias 3 e 4). | `atividades/` | não iniciado |
+| P12 | Tokenizador offline | Demonstração de tokens embutida, codificação real da OpenAI. | — | não iniciado |
