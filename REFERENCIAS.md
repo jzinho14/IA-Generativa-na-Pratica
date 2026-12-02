@@ -98,6 +98,7 @@ Lista inicial, localizada em 02/12. Nenhuma foi lida a fundo ainda.
 |---|---|---|---|---|
 | A01 | `Transcrição - How I Use AI by Andrej Karpathy.docx` | Transcrição do V01 gerada pelo YouTube e salva pelo João. | PC: `Referências/`; cópia limpa em `referencias/transcricoes/` | capturado |
 | A02 | `transcricoes-youtube.json` | Metadados e transcrições de V02 a V22. | `referencias/origem/` | no repositório |
+| A04 | Modelo de apresentação e prompt | `Modelo-apresentacao-Senac.html` (lido por inteiro, exceto fontes e logo embutidos) e o prompt com as regras do formato. | `apresentacao/modelo/` | lido |
 | A03 | Convite do evento (banner) | Recebido em 02/12: curso "IA Generativa na Prática", 19h às 22h, 60 vagas por turma, mesmo conteúdo nos dois dias. | conversa; dados em `roteiro/PROPOSTA.md` | lido |
 
 ## 6. Trabalho produzido (o que foi feito e implementado)
@@ -114,5 +115,6 @@ Lista inicial, localizada em 02/12. Nenhuma foi lida a fundo ainda.
 | P08 | Relatório aprofundado | Para o João conferir o próprio conhecimento. | — | não iniciado |
 | P09 | Roteiro pessoal de fala | Guia do João durante a palestra. | — | não iniciado |
 | P10 | Apresentação | Slides com demonstração de tokens embutida. | — | não iniciado |
+| P13 | Roteiro slide a slide | 74 slides em 11 blocos, identidade visual, prática unificada, riscos e decisões. | `apresentacao/ROTEIRO-SLIDES.md` | aguardando aprovação |
 | P11 | Fichas das atividades | Uma ficha por atividade, para quem conduz (dias 3 e 4). | `atividades/` | não iniciado |
 | P12 | Tokenizador offline | Página que roda sem internet com a codificação o200k_base; IDs conferidos contra a biblioteca gpt-tokenizer 4.1.2. | `apresentacao/demos/` | feito e testado |

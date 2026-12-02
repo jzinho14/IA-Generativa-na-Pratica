@@ -1,5 +1,7 @@
 # Proposta de estrutura
 
+> **Atualização de 02/12, 20h45:** a divisão de tempo e a parte prática foram substituídas pelo que está em [`apresentacao/ROTEIRO-SLIDES.md`](../apresentacao/ROTEIRO-SLIDES.md): 60 a 80 min de teoria e uma prática unificada de 60 a 90 min (construir um sistema do zero). As atividades A1 a A6 abaixo ficam como banco de ideias.
+
 Versão 2, 02/12/2026, 19h50. Base para montar slides, roteiro de fala e atividades.
 
 ## O evento, como está no convite
