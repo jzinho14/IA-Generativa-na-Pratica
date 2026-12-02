@@ -2,8 +2,8 @@
 
 ## O evento
 
-- **O quê:** palestra sobre IA agêntica, com parte teórica e atividades práticas.
-- **Quando:** quinta, 03/12/2026, das 19h às 22h.
+- **O quê:** curso "IA Generativa na Prática", dentro da Semana de Tecnologia e IA em Saúde (FMABC). O recorte do João é IA agêntica, com parte teórica e atividades práticas.
+- **Quando:** quinta, 03/12/2026, das 19h às 22h (João com o prof. Jorge). O mesmo conteúdo é dado em 04/12 pelo prof. Raphael Prado Ruiz, que também usará este material.
 - **Onde:** Parque Tecnológico de Santo André (SP). Sala para 60 pessoas, 30 computadores.
 - **Quem pediu:** professor Jorge, coordenador do curso de Tecnologia em Inteligência Artificial da FMABC.
 - **Formato pedido:** 40 a 50 minutos, no máximo, de teoria e introdução; o restante (cerca de 2 horas) em prática.
@@ -41,8 +41,8 @@ modelo → tokens → contexto → ferramentas → agente → skills, plugins e 
 
 ## Pontos que ficaram ambíguos no pedido (ditado por áudio)
 
-- "Eventim" como site de ingressos e o convite: o convite não chegou.
-- "Vídeo complementar para como tudo isso funciona" aponta para um vídeo sobre laços de verificação no Claude Code (V06). Pode ter sido o link errado.
+- O site de inscrição é o Even3 (não "Eventim"); convite recebido.
+- V06 (laços de verificação): confirmado pelo João como o vídeo pretendido.
 - Os três vídeos "mais longos da Anthropic" (V07, V08, V09) são palestras técnicas de conferência, acima do nível do público.
 - A skill do conselho foi atribuída a "Oli Liman": o autor é Ole Lehmann, e o repositório está na conta aiwithremy.
 - "A gente não pode falar isso aí na palestra": entendido como "não expor detalhes do curso".
@@ -51,5 +51,4 @@ modelo → tokens → contexto → ferramentas → agente → skills, plugins e 
 
 - YouTube não é acessível da nuvem; as transcrições só saem pelo Chrome do PC do João.
 - Dois vídeos não têm legendas (V07 e V15).
-- O arquivo com as transcrições foi baixado para Downloads; a nuvem não tem acesso a essa pasta.
 - A nuvem não cria repositórios no GitHub; só trabalha em repositórios já existentes e autorizados.
