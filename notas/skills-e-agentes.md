@@ -1,6 +1,6 @@
 # Skills e agentes — catálogo de demonstrações e atividades
 
-Versão 1, 02/12/2026. Para cada item: o que é, que conceito ilustra, a demonstração do apresentador e uma atividade que a sala consegue fazer em qualquer IA gratuita.
+Versão 2, 02/12/2026. Ponytail, founder-skill e pentest-ai-agents têm licença MIT. Para cada item: o que é, que conceito ilustra, a demonstração do apresentador e uma atividade que a sala consegue fazer em qualquer IA gratuita.
 
 Fontes lidas em 02/12: READMEs dos repositórios (só o início de cada um) e resultados de busca. Nenhum `SKILL.md` foi lido por inteiro e nada foi instalado nem testado. Tudo o que depende de instalação está marcado **testar antes**.
 
@@ -33,7 +33,7 @@ O repositório [anthropics/healthcare](https://github.com/anthropics/healthcare)
 
 - **Skills listadas:** extração de dados estruturados de notas clínicas com indicação do trecho de origem; geração de protocolo de ensaio clínico; autorização prévia; codificação ICD-10-CM; desenvolvimento FHIR; perguntas sobre um conjunto de contratos com citações verificadas.
 - **Conexões MCP listadas:** PubMed, Clinical Trials, ICD-10, NPI Registry, CMS Coverage, FHIR.
-- **Outros achados:** `pyhealth` (coleção k-dense-ai/scientific-agent-skills) para modelos preditivos com dados clínicos; `health-skillz` (jmandel) para a pessoa analisar os próprios prontuários. Só vistos em catálogo; não lidos.
+- **Outros achados:** `pyhealth` (coleção k-dense-ai/scientific-agent-skills) para modelos preditivos com dados clínicos; `health-skillz` (jmandel) para a pessoa analisar os próprios prontuários; `HealthSim`, que gera dados de saúde sintéticos (pacientes, contas, receitas) e pode servir para criar os casos fictícios das atividades; `clinical-skills` (aizech), para imagem médica e fluxos clínicos. Só vistos em catálogo; não lidos.
 
 **Cuidados para a fala:**
 - É material feito para o sistema de saúde dos Estados Unidos: CMS, NPI e ICD-10-CM não são o SUS, o CNES nem a CID-10 usada no Brasil. PubMed e ClinicalTrials.gov servem em qualquer país.

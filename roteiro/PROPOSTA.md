@@ -60,6 +60,8 @@ Regras: casos fictícios; funciona em ChatGPT, Gemini, Claude, Qwen ou DeepSeek 
 
 Intervalo de 10 minutos depois da A3.
 
+Cada atividade terá uma ficha em `atividades/`, com o passo a passo de quem conduz (serve aos dias 3 e 4).
+
 As atividades opcionais ligadas a cada skill ou agente (B1 a B10) estão em [`notas/skills-e-agentes.md`](../notas/skills-e-agentes.md). As escolhidas entram no lugar de A5 ou A6, ou como demonstração do bloco 5.
 
 ## Perguntas ainda abertas
@@ -67,6 +69,7 @@ As atividades opcionais ligadas a cada skill ou agente (B1 a B10) estão em [`no
 1. Os 30 computadores têm conta logada em alguma IA, ou cada pessoa entra com a própria?
 2. Formato dos slides: página HTML única com tudo embutido (funciona sem internet e serve ao prof. Raphael) ou apresentação no Claude?
 3. Quais atividades B entram.
+4. O conector do PubMed estará disponível na conta do João no dia (demonstração B2)?
 
 ## A verificar antes de fechar
 
