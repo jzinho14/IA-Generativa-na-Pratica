@@ -117,7 +117,7 @@ Lista inicial, localizada em 02/12. Nenhuma foi lida a fundo ainda.
 | P07 | Proposta de estrutura | Blocos da teoria, atividades A1 a A6, decisões tomadas e perguntas abertas. | `roteiro/PROPOSTA.md` | versão 2 |
 | P08 | Relatório aprofundado | Conteúdo por bloco, perguntas difíceis, o que foi e o que não foi verificado. | `relatorio/RELATORIO-APROFUNDADO.md` | versão 1 |
 | P09 | Guia do condutor e roteiro de fala | Preparação, tempos, fala por bloco, condução da prática, pendências. | `atividades/GUIA-DO-CONDUTOR.md` | versão 1 |
-| P10 | Apresentação | 89 slides, arquivo único, cerca de 20 simuladores; verificada por capturas e por teste automático de todos os controles. | `apresentacao/IA-Generativa-na-Pratica.html` | versão 1 |
+| P10 | Apresentação | 90 slides, arquivo único, cerca de 20 simuladores; verificada por capturas e por teste automático de todos os controles. | `apresentacao/IA-Generativa-na-Pratica.html` | versão 1 |
 | P13 | Roteiro slide a slide | Blocos, identidade visual, prática unificada, riscos e decisões. | `apresentacao/ROTEIRO-SLIDES.md` | aprovado em 03/12 |
 | P14 | Formulário de galeria e avaliação | Script que cria o formulário e a planilha de respostas no Google. | `formulario/criar_formulario.gs` | escrito, não executado |
 | P11 | Kit da prática | REGRAS.md, PROMPTS.md (8 passos e prompt-mestre) e sistema-gabarito com 33 testes. | `kit/` | versão 1; prompts não testados em contas gratuitas |

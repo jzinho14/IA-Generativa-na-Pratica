@@ -21,8 +21,19 @@ add(SEC, '', '''
     <div><b class="orange" style="display:inline-block;width:130px">03/12</b> João Henrique Ferreira · Prof. Dr. Jorge de O. Echeimberg</div>
     <div><b class="orange" style="display:inline-block;width:130px">04/12</b> Prof. Me. Raphael Prado Ruiz</div>
   </div>
-  <div class="abs lbl" style="left:63px;top:880px">Realização e patrocínio</div>
-''' + logos(63, 922), nolegend=True, raw=True, rodape=False)
+  <div class="abs lbl" style="left:63px;top:842px">Realização e patrocínio</div>
+''' + logos(63, 880, h=140, gap=56), nolegend=True, raw=True, rodape=False)
+
+# oferecimento, como abertura de filme: os logos aparecem em sequência
+add(SEC, '', '''
+  <div class="abs ofe ofe0" style="left:0;right:0;top:250px;text-align:center;font-size:30px;font-weight:600;letter-spacing:8px;color:var(--gray)">OFERECIMENTO</div>
+  <i class="abs lgi lg-fmabc ofe ofe1" role="img" aria-label="FMABC Centro Universitário" style="left:356px;top:370px;width:806px;height:280px"></i>
+  <i class="abs lgi lg-niace ofe ofe2" role="img" aria-label="NIACE" style="left:1284px;top:370px;width:280px;height:280px"></i>
+  <div class="abs ofe ofe3" style="left:1124px;top:676px;width:600px;text-align:center;line-height:1.35">
+    <div style="font-size:34px;font-weight:800;color:var(--navy);letter-spacing:2px">NIACE</div>
+    <div style="font-size:26px;color:var(--gray)">Núcleo de Inteligência Artificial<br>e Computação em Educação</div>
+  </div>
+''', nolegend=True, raw=True, rodape=False, nocenter=True)
 
 add(SEC, 'Objetivos', vc('''
   <div style="display:grid;grid-template-columns:900px 860px;row-gap:80px">

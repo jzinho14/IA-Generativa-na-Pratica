@@ -12,7 +12,7 @@ Versão 1, 03/12/2026. Escrito para o João conferir o próprio conhecimento. Se
 
 **O essencial.** Um modelo de linguagem recebe uma sequência de tokens e calcula, para cada token possível, a probabilidade de ele ser o próximo. Um deles é sorteado, entra na sequência, e o cálculo recomeça. A resposta inteira nasce assim, um pedaço por vez.
 
-**Tokens.** O texto é cortado em pedaços por um tokenizador. Palavras comuns costumam ser um token; palavras raras, nomes próprios e termos técnicos viram vários. A documentação do Gemini usa a aproximação de quatro caracteres por token. Em português a média costuma ser um pouco pior que em inglês, porque os tokenizadores foram ajustados sobretudo com texto em inglês: vale mostrar a mesma frase nas duas línguas no slide 11.
+**Tokens.** O texto é cortado em pedaços por um tokenizador. Palavras comuns costumam ser um token; palavras raras, nomes próprios e termos técnicos viram vários. A documentação do Gemini usa a aproximação de quatro caracteres por token. Em português a média costuma ser um pouco pior que em inglês, porque os tokenizadores foram ajustados sobretudo com texto em inglês: vale mostrar a mesma frase nas duas línguas no slide 12.
 
 Consequências práticas:
 - O modelo não vê letras. Contar letras, soletrar e fazer rima são tarefas em que ele tropeça.
@@ -78,7 +78,7 @@ Um dos rankings da Scale, o MultiChallenge, mede justamente se o modelo mantém 
 
 Retrato de 02/12/2026: o líder muda conforme a tarefa (um Gemini em texto, um Qwen em busca, modelos da OpenAI em imagem, um Claude em agentes e código). É o melhor argumento contra "a melhor IA".
 
-**Pergunta difícil.** *"Qual eu assino?"* O guia de cinco passos do slide 36. Não recomende uma marca: mostre como decidir.
+**Pergunta difícil.** *"Qual eu assino?"* O guia de cinco passos do slide 37. Não recomende uma marca: mostre como decidir.
 
 ## 5. Engenharia de prompt
 
@@ -103,7 +103,7 @@ Li os guias oficiais da Anthropic, da OpenAI e do Google. Eles concordam em quas
 
 **Tamanho da resposta.** Na API há um teto de tokens de saída; estourou, o texto é cortado. No chat, controla-se pelo pedido. A OpenAI tem ainda um controle de verbosidade.
 
-**Custo.** Paga-se por tokens lidos e escritos. A conversa é reenviada a cada mensagem, então o total lido cresce com o quadrado do número de mensagens: é o que o simulador do slide 42 mostra. Os provedores oferecem cache de prompt (partes repetidas custam menos); a OpenAI recomenda pôr o conteúdo fixo no começo e o variável no fim.
+**Custo.** Paga-se por tokens lidos e escritos. A conversa é reenviada a cada mensagem, então o total lido cresce com o quadrado do número de mensagens: é o que o simulador do slide 43 mostra. Os provedores oferecem cache de prompt (partes repetidas custam menos); a OpenAI recomenda pôr o conteúdo fixo no começo e o variável no fim.
 
 **O caminho de volta.** Chegou ao resultado depois de vários ajustes? Peça à IA o prompt único que chegaria lá de primeira. É a forma mais barata de transformar uma conversa em procedimento reutilizável. A Anthropic indica uma receita de "metaprompt" para o movimento inverso: pedir à IA o primeiro rascunho de um prompt.
 

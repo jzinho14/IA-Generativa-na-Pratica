@@ -121,6 +121,11 @@ ul.ck{font-size:31px}
 
 /* logos (imagens embutidas pelo build.py) */
 .lgi{display:block;background:center/contain no-repeat;font-style:normal}
-.rod{position:absolute;left:64px;bottom:20px;display:flex;align-items:center;gap:18px;z-index:4;pointer-events:none}
-.rod .lg-fmabc{height:46px;width:132px}.rod .lg-niace{height:46px;width:46px}
-.slide .legend{left:300px}
+.rod{position:absolute;left:64px;bottom:16px;display:flex;align-items:center;gap:18px;z-index:4;pointer-events:none}
+.rod .lg-fmabc{height:60px;width:173px}.rod .lg-niace{height:60px;width:60px}
+.slide .legend{left:350px}
+/* oferecimento: entrada em sequência, como abertura de filme */
+@keyframes ofeIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.slide.active .ofe{animation:ofeIn 1s ease both}
+.slide.active .ofe0{animation-delay:.1s}.slide.active .ofe1{animation-delay:.5s}
+.slide.active .ofe2{animation-delay:1.1s}.slide.active .ofe3{animation-delay:1.5s}
