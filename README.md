@@ -7,18 +7,33 @@ Material de preparação da palestra de 03/12/2026 (19h às 22h, Parque Tecnoló
 - [`CONTEXTO.md`](CONTEXTO.md): o evento, os requisitos, as entregas e o que ficou em aberto.
 - [`REFERENCIAS.md`](REFERENCIAS.md): índice de todas as fontes e de tudo o que foi produzido, com situação e uso.
 
+## Onde está cada coisa
+
+| Você quer | Abra |
+|---|---|
+| Dar a aula | `apresentacao/IA-Generativa-na-Pratica.html` (dois cliques; funciona sem internet) |
+| Saber como conduzir | `atividades/GUIA-DO-CONDUTOR.md` |
+| Estudar o conteúdo | `relatorio/RELATORIO-APROFUNDADO.md` |
+| Entregar as regras às duplas | `kit/REGRAS.md` |
+| Ver os prompts de cada passo | `kit/PROMPTS.md` |
+| Ver o sistema pronto | `kit/gabarito/agenda-clinica/index.html` |
+| Criar o formulário de galeria e avaliação | `formulario/criar_formulario.gs` |
+| Mudar um slide | `apresentacao/src/` e depois `python3 apresentacao/build.py` |
+| Conferir os slides por capturas | `python3 apresentacao/capturas.py pasta` (requer Playwright e Chrome) |
+| Saber de onde veio cada informação | `REFERENCIAS.md` |
+
 ## Estrutura
 
 ```
-CONTEXTO.md              o que é o projeto e o que foi pedido
-REFERENCIAS.md           índice de fontes e de trabalho produzido
-notas/                   notas próprias por tema (leaderboards, conselho de IAs, tokenizadores)
-referencias/transcricoes/  transcrições dos vídeos, um arquivo por vídeo
-scripts/                 utilitários (separar o JSON de transcrições)
-relatorio/               relatório aprofundado (a criar)
-roteiro/                 roteiro pessoal de fala (a criar)
-apresentacao/            slides e demonstrações (a criar)
-atividades/              roteiros das atividades práticas (a criar)
+apresentacao/   arquivo final, fontes (src/), build.py, capturas.py, roteiro aprovado, modelo
+atividades/     guia do condutor
+kit/            REGRAS.md, PROMPTS.md e o sistema-gabarito
+formulario/     script que cria o formulário do Google
+relatorio/      relatório aprofundado
+roteiro/        proposta inicial (histórico)
+notas/          leaderboards, conselho de IAs, tokenizadores, skills e agentes
+referencias/    transcrições dos vídeos
+scripts/        utilitários
 ```
 
 ## Observações

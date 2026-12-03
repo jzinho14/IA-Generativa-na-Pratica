@@ -1,7 +1,7 @@
 # Referências — curso "IA Generativa na Prática" (FMABC, 03 e 04/12/2026)
 
 Índice vivo de tudo o que entrou no projeto: o que é, por que importa, onde está salvo e onde foi usado.
-Última atualização: 02/12/2026, 20h (horário de São Paulo).
+Última atualização: 03/12/2026, 2h (horário de São Paulo).
 
 ## Como ler este arquivo
 
@@ -91,6 +91,9 @@ Lista inicial, localizada em 02/12. Nenhuma foi lida a fundo ainda.
 | D18 | Qwen | [Qwen-Agent](https://qwenlm.github.io/Qwen-Agent/en/guide/get_started/features) | Framework aberto de agentes | pendente |
 | D19 | DeepSeek | [Tool calls](https://api-docs.deepseek.com/guides/tool_calls) | Chamada de ferramentas; o modelo pede, quem executa é o seu código | pendente |
 | D20 | DeepSeek | [Ferramentas web](https://api-docs.deepseek.com/guides/web_tools.md) | Busca e leitura de páginas | pendente |
+| D21 | Anthropic | [Guia de engenharia de prompt](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) | Técnicas e o que fazer antes de otimizar | lido em resumo (03/12); usado no bloco G e no relatório |
+| D22 | OpenAI | [Guia de engenharia de prompt](https://developers.openai.com/api/docs/guides/prompt-engineering) | Papéis, estrutura, exemplos, modelos de raciocínio | lido em resumo (03/12); usado no bloco G e no relatório |
+| D23 | Google | [Estratégias de prompt](https://ai.google.dev/gemini-api/docs/prompting-strategies) | Exemplos, parâmetros (temperatura, topK, topP) | lido em resumo (03/12); usado no bloco G e no relatório |
 
 ## 5. Arquivos locais
 
@@ -112,9 +115,10 @@ Lista inicial, localizada em 02/12. Nenhuma foi lida a fundo ainda.
 | P05 | Script de separação | Gera um arquivo por vídeo a partir do JSON. | `scripts/separar_transcricoes.py` | feito e executado (20 transcrições) |
 | P06 | Catálogo de skills e agentes | Dez demonstrações (B1 a B10): conceito, demo do apresentador e atividade para a sala. | `notas/skills-e-agentes.md` | versão 2 |
 | P07 | Proposta de estrutura | Blocos da teoria, atividades A1 a A6, decisões tomadas e perguntas abertas. | `roteiro/PROPOSTA.md` | versão 2 |
-| P08 | Relatório aprofundado | Para o João conferir o próprio conhecimento. | — | não iniciado |
-| P09 | Roteiro pessoal de fala | Guia do João durante a palestra. | — | não iniciado |
-| P10 | Apresentação | Slides com demonstração de tokens embutida. | — | não iniciado |
-| P13 | Roteiro slide a slide | 74 slides em 11 blocos, identidade visual, prática unificada, riscos e decisões. | `apresentacao/ROTEIRO-SLIDES.md` | aguardando aprovação |
-| P11 | Fichas das atividades | Uma ficha por atividade, para quem conduz (dias 3 e 4). | `atividades/` | não iniciado |
+| P08 | Relatório aprofundado | Conteúdo por bloco, perguntas difíceis, o que foi e o que não foi verificado. | `relatorio/RELATORIO-APROFUNDADO.md` | versão 1 |
+| P09 | Guia do condutor e roteiro de fala | Preparação, tempos, fala por bloco, condução da prática, pendências. | `atividades/GUIA-DO-CONDUTOR.md` | versão 1 |
+| P10 | Apresentação | 89 slides, arquivo único, cerca de 20 simuladores; verificada por capturas e por teste automático de todos os controles. | `apresentacao/IA-Generativa-na-Pratica.html` | versão 1 |
+| P13 | Roteiro slide a slide | Blocos, identidade visual, prática unificada, riscos e decisões. | `apresentacao/ROTEIRO-SLIDES.md` | aprovado em 03/12 |
+| P14 | Formulário de galeria e avaliação | Script que cria o formulário e a planilha de respostas no Google. | `formulario/criar_formulario.gs` | escrito, não executado |
+| P11 | Kit da prática | REGRAS.md, PROMPTS.md (8 passos e prompt-mestre) e sistema-gabarito com 33 testes. | `kit/` | versão 1; prompts não testados em contas gratuitas |
 | P12 | Tokenizador offline | Página que roda sem internet com a codificação o200k_base; IDs conferidos contra a biblioteca gpt-tokenizer 4.1.2. | `apresentacao/demos/` | feito e testado |
