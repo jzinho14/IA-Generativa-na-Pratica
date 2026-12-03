@@ -8,7 +8,7 @@ Arquivo da aula: `apresentacao/IA-Generativa-na-Pratica.html` (dois cliques, abr
 
 - [ ] Abrir a apresentação no computador que vai ao projetor e percorrer os 90 slides uma vez.
 - [ ] **Testar os prompts do `kit/PROMPTS.md` numa conta gratuita** de pelo menos duas IAs. Ainda não foram testados; ajuste o que não funcionar em `apresentacao/src/pratica.py` e rode `python3 apresentacao/build.py`.
-- [ ] Preencher o que está entre colchetes na apresentação: endereço do kit (slide 72), endereço do formulário (slide 83), e-mails (slide 90), repositório (slide 87). Os códigos QR são espaços reservados.
+- [ ] Digitar no próprio slide o endereço do kit (slide 72) e o do formulário (slide 83): o código QR aparece na hora e o endereço fica salvo naquele navegador. O do kit aparece também no slide 87. Dá para abrir o arquivo já preenchido: `IA-Generativa-na-Pratica.html?kit=ENDEREÇO&form=ENDEREÇO`.
 - [ ] Criar o formulário: `formulario/criar_formulario.gs` (instruções no próprio arquivo).
 - [ ] Decidir como o `REGRAS.md` chega às duplas: link curto, pasta compartilhada ou pendrive.
 - [ ] Copiar a pasta `kit/` para um pendrive (plano B sem internet).
@@ -66,7 +66,7 @@ A versão do gabarito com o botão de API **não existe ainda**: é uma pendênc
 **F. Como escolher.**
 - Slide 30: mova os três controles. Mensagem: comece no equilibrado.
 - Slide 31: a regra prática (melhorar o pedido → ligar o raciocínio → trocar de modelo) é a ponte para o bloco seguinte.
-- Slide 33 tem o selo "a verificar": diga que os nomes mudam e mande abrir o seletor da própria IA.
+- Slide 33 tem o selo "muda com frequência": diga que os nomes mudam e mande abrir o seletor da própria IA.
 - Slides 35 e 36: os dados são de 02/12/2026. Em 35, troque de aba e mostre o líder mudando. Em 36, abra DrugDiscoveryBench (gancho com a abertura) e DistressBench.
 - Slide 37: aproxime as duas notas até virar empate.
 
@@ -75,7 +75,7 @@ A versão do gabarito com o botão de API **não existe ainda**: é uma pendênc
 - Slide 40: ligue as partes uma a uma e mostre os tokens subindo. Bom prompt custa mais tokens de entrada e economiza idas e vindas.
 - Slide 42: temperatura. O aviso em letra menor, embaixo do texto, é importante: há fabricante que recomenda não mexer no padrão em modelos novos.
 - Slide 43: aumente o número de mensagens e mostre a conta crescer.
-- Slide 44 tem o selo "a verificar".
+- Slide 44 tem o selo "muda com frequência".
 - Slide 47 prepara o passo 7 da prática.
 
 **H. De chatbot a agente.** O slide 52 (ciclo) é o centro do curso: a verificação é o que separa agente de gerador de texto. O slide 53 fecha a história da abertura.
@@ -109,6 +109,7 @@ Se a IA de uma dupla atingir o limite de mensagens: abrir outra IA, colar o `REG
 
 - Prompts não testados em contas gratuitas.
 - Versão do gabarito com o botão de API para a demonstração do slide 61.
-- Tabelas com o selo "a verificar" (slides 33, 44 e 57).
-- Códigos QR, endereços e e-mails.
+- Tabelas com o selo "muda com frequência" (slides 33, 44 e 57): o conteúdo não foi conferido nas páginas oficiais de cada empresa.
+- Endereço público para o kit: o repositório é privado, então o `REGRAS.md` precisa de um link (pasta compartilhada, por exemplo) ou de pendrive.
+- Formulário: rodar `formulario/criar_formulario.gs` e digitar o endereço no slide 83.
 - Passo a passo atual do GitHub Pages: o cartão do passo 8 deixa a IA guiar; confirme uma vez antes da aula.

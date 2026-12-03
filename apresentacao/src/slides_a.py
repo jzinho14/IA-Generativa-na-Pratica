@@ -317,7 +317,7 @@ add(SEC, 'Equivalentes entre provedores', vc(tbl(
      ['DeepSeek', 'DeepSeek', 'DeepSeek V4 (Pro, Flash)']],
     widths=['300px', '300px', None])
     + '<div class="box o p26" style="margin-top:22px">Nomes mudam a cada poucos meses. <b>Abra o seletor de modelo da sua IA</b> e descubra quais são o rápido, o equilibrado e o forte de hoje.</div>'
-    '<div class="small" style="margin-top:12px">Qual nome corresponde a qual nível, e o que cada plano gratuito libera, ainda precisa ser conferido nas páginas oficiais.</div>'),
+    '<div class="small" style="margin-top:12px">Qual nome corresponde a qual nível, e o que cada plano gratuito libera, muda de um mês para o outro: confira na página oficial de cada empresa.</div>'),
     selo='ver')
 
 add(SEC, 'Dois tipos de ranking', vc('''<div class="vs">

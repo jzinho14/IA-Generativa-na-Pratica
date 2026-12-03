@@ -33,7 +33,7 @@ G = {
 }
 
 SELOS = {'demo': 'Demonstração', 'vez': 'Sua vez', 'ilu': 'Ilustrativo',
-         'dado': 'Dados de 02/12/2026', 'ver': 'A verificar'}
+         'dado': 'Dados de 02/12/2026', 'ver': 'Muda com frequência'}
 SLIDES = []
 
 

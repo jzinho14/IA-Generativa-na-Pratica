@@ -140,3 +140,24 @@ $$('.apib',stage).forEach(w=>{
     out.innerHTML=`Entrada: <b>${fmt(tin)} tokens</b>. Resposta: no máximo <b>${fmt(+max.value)}</b>.<br>${+max.value<=60?'Limite baixo: a resposta pode ser cortada no meio da frase.':'O limite é um teto: você paga só pelo que for escrito.'}`;}
   [mod,max,sys].forEach(x=>x.addEventListener('change',upd));msg.addEventListener('input',upd);upd();
 });
+
+/* ---- endereços que o condutor digita no próprio slide (ficam salvos neste navegador) e código QR ----
+   Também dá para abrir o arquivo já com eles: IA-Generativa-na-Pratica.html?kit=ENDERECO&form=ENDERECO */
+(function(){
+  const mem={};
+  const get=k=>{try{const v=localStorage.getItem('igp.addr.'+k);if(v!==null)return v;}catch(e){}return mem[k]||'';};
+  const set=(k,v)=>{mem[k]=v;try{localStorage.setItem('igp.addr.'+k,v);}catch(e){}};
+  const url=v=>/^[a-z]+:\/\//i.test(v)?v:'https://'+v;
+  function sync(k,from){const v=get(k).trim();
+    $$('.adrin[data-k="'+k+'"]',stage).forEach(i=>{if(i!==from)i.value=v;});
+    $$('.adrtx[data-k="'+k+'"]',stage).forEach(t=>{t.textContent=v||t.dataset.vazio||'';});
+    $$('.adrqr[data-k="'+k+'"]',stage).forEach(b=>{b.classList.remove('has');
+      if(!v||typeof qrcode==='undefined'){b.textContent=v?'':'o código aparece quando houver endereço';return;}
+      try{const q=qrcode(0,'M');q.addData(url(v));q.make();b.innerHTML=q.createSvgTag({cellSize:8,margin:2,scalable:true});b.classList.add('has');}
+      catch(e){b.textContent='endereço longo demais para o código';}});}
+  try{const ps=new URLSearchParams(location.search);['kit','form'].forEach(k=>{if(ps.get(k))set(k,ps.get(k));});}catch(e){}
+  $$('.adrin',stage).forEach(i=>{
+    i.addEventListener('input',()=>{set(i.dataset.k,i.value);sync(i.dataset.k,i);});
+    i.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();i.blur();}});});
+  ['kit','form'].forEach(k=>sync(k));
+})();

@@ -416,7 +416,7 @@ ARV = '''agenda-clinica/
 add(SEC, 'O kit', two(
     '<div class="p30">Vocês recebem um arquivo: o <b>REGRAS.md</b>. É a "skill" do projeto, escrita para a IA ler.</div>'
     '<ul class="ck" style="margin-top:14px"><li>O que o sistema precisa fazer</li><li>Tecnologias permitidas</li><li>A organização das pastas</li><li>Como a IA deve responder (para gastar poucas mensagens)</li><li>Segurança, privacidade e celular</li><li>O que testar e quando está pronto</li></ul>'
-    '<div style="display:flex;gap:24px;align-items:center;margin-top:18px"><div class="qr">código QR<br>do kit<br>(a inserir)</div><div><div class="lbl">baixe em</div><div class="url">[endereço do kit]</div></div></div>',
+    '<div style="display:flex;gap:24px;align-items:center;margin-top:18px"><div class="qr adrqr" data-k="kit"></div><div style="flex:1"><div class="lbl">onde baixar o REGRAS.md</div><input class="txt adrin" type="text" data-k="kit" placeholder="digite ou cole o endereço e tecle Enter" style="margin-top:8px"><div class="small" style="margin-top:8px;font-size:22px">Sem endereço? O arquivo passa de mão em mão, por pendrive.</div></div></div>',
     '<div class="lbl" style="margin-bottom:8px">as pastas que vocês vão criar à mão</div><pre class="code" style="font-size:25px;padding:26px 34px">' + ARV + '</pre>',
     cols='900px 1fr'), nolegend=True)
 
@@ -455,7 +455,7 @@ for p in pratica.PASSOS:
 add(SEC, 'Passo 9 · Mostrar', two(
     '<ul class="ck"><li>Abram o formulário pelo código ou pelo endereço</li><li>Colem o <b>link</b> do sistema de vocês (quem publicou) ou escrevam o nome da dupla</li><li>Respondam à <b>avaliação</b> do curso: leva dois minutos</li></ul>'
     '<div class="box o p26" style="margin-top:20px">Quem quiser, mostra na frente: abrimos o link no telão.</div>',
-    '<div style="display:flex;gap:30px;align-items:center"><div class="qr">código QR<br>do formulário<br>(a inserir)</div><div><div class="lbl">formulário</div><div class="url">[endereço do formulário]</div></div></div>',
+    '<div><div class="qr adrqr" data-k="form" style="width:330px;height:330px"></div><div style="margin-top:20px"><div class="lbl">endereço do formulário</div><input class="txt adrin" type="text" data-k="form" placeholder="digite ou cole o endereço e tecle Enter" style="margin-top:8px"></div></div>',
     cols='900px 1fr'), selo='vez', nolegend=True)
 
 add(SEC, 'Ao vivo: a IA dirigindo o navegador', vc(
@@ -483,7 +483,7 @@ add(SEC, 'Para continuar', vc(tbl(['O quê', 'Onde'], [
     ['Rankings', 'arena.ai/leaderboard · labs.scale.com/leaderboard'],
     ['Ver tokens', 'tiktokenizer.org'],
     ['Guias oficiais de prompt', 'Documentação da Anthropic, da OpenAI e do Google (busque "prompt engineering" + o nome)'],
-    ['O material deste curso', '[endereço do repositório ou do kit]'],
+    ['O material deste curso', '<span class="adrtx" data-k="kit" data-vazio="Peça a quem conduziu a aula"></span>'],
 ], cls='sm', widths=['620px', None])), nolegend=True)
 
 add(SEC, 'Agradecimentos', vitrine_logos('AGRADECIMENTOS', 'Obrigado a quem veio, a quem organizou e a quem apoia a Semana de Tecnologia e IA em Saúde.'),
@@ -492,11 +492,11 @@ add(SEC, 'Agradecimentos', vitrine_logos('AGRADECIMENTOS', 'Obrigado a quem veio
 add(SEC, 'Glossário', '<div class="abs" id="glossSlide" style="left:64px;top:200px;width:1790px;columns:3;column-gap:50px;font-size:22px;line-height:1.35"></div>',
     init='glossSlide', nolegend=True, nocenter=True)
 
-add(SEC, 'Contato', vc(
-    '<div class="big">Dúvidas depois da aula?</div>'
-    '<div class="p34" style="margin-top:40px"><b class="orange" style="display:inline-block;width:140px">03/12</b> João Henrique Ferreira · [e-mail]<br>'
-    '<span style="display:inline-block;width:140px"></span> Prof. Dr. Jorge de O. Echeimberg · [e-mail]</div>'
-    '<div class="p34" style="margin-top:24px"><b class="orange" style="display:inline-block;width:140px">04/12</b> Prof. Me. Raphael Prado Ruiz · [e-mail]</div>', width=1500), nolegend=True)
+add(SEC, 'Quem conduziu', vc(
+    '<div class="big">Dúvidas? <em>Fale com a gente</em> ao fim da aula.</div>'
+    '<div class="p34" style="margin-top:40px"><b class="orange" style="display:inline-block;width:140px">03/12</b> João Henrique Ferreira<br>'
+    '<span style="display:inline-block;width:140px"></span> Prof. Dr. Jorge de O. Echeimberg</div>'
+    '<div class="p34" style="margin-top:24px"><b class="orange" style="display:inline-block;width:140px">04/12</b> Prof. Me. Raphael Prado Ruiz</div>', width=1500), nolegend=True)
 
 # kit/PROMPTS.md sai da mesma fonte dos cartões
 (RAIZ / 'kit' / 'PROMPTS.md').write_text(pratica.markdown(), encoding='utf-8')

@@ -193,7 +193,7 @@ Cada passo é um **cartão que vira**. Na frente, a **necessidade**: o que preci
 | 86 | Para continuar | Vídeos, rankings, tokenizador, guias oficiais de prompt, repositório | Links |
 | 87 | Agradecimentos | Mesmo desenho do oferecimento: logos FMABC e NIACE centralizados, legenda do NIACE e a frase de agradecimento | Entrada em sequência |
 | 88 | Glossário | Gerado da lista de termos | — |
-| 89 | Contato | Nomes e e-mails dos dois dias | — |
+| 89 | Quem conduziu | Nomes dos dois dias, sem e-mails | — |
 
 ## 4. A prática unificada
 
