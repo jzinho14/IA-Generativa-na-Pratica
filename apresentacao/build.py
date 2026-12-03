@@ -73,6 +73,11 @@ def main():
             + '<script>' + tk.replace('</script', '<\\/script') + '</script>\n<script>' + qr.replace('</script', '<\\/script') + '</script>\n<script>' + js + '</script></body></html>\n')
     saida = AQUI / 'IA-Generativa-na-Pratica.html'
     saida.write_text(html, encoding='utf-8')
+    # cópia para publicação (GitHub Pages lendo a pasta /docs da branch main)
+    docs = AQUI.parent / 'docs'
+    docs.mkdir(exist_ok=True)
+    (docs / 'index.html').write_text(html, encoding='utf-8')
+    (docs / 'REGRAS.txt').write_text((AQUI.parent / 'kit' / 'REGRAS.md').read_text(encoding='utf-8'), encoding='utf-8')
     print(f'{len(lib.SLIDES)} slides · {saida.stat().st_size / 1e6:.1f} MB · {saida.name}')
 
 
