@@ -1,6 +1,6 @@
 # Roteiro slide a slide — para aprovação
 
-Versão 2.1, 03/12/2026, 0h. Capa fixa com os dois dias. Inclui o bloco de engenharia de prompt, a seleção de modelo por etapa e os cartões de necessidade que viram. Segue o `Prompt — apresentação interativa em HTML` e parte do `Modelo-apresentacao-Senac.html` (núcleo, menu, celular e zoom mantidos; trocam-se slides, lista de termos, cores e funções de inicialização). Nada será construído antes da sua aprovação.
+Versão 2.2, 03/12/2026, 0h. Capa fixa com os dois dias; tema claro em todos os slides. Inclui o bloco de engenharia de prompt, a seleção de modelo por etapa e os cartões de necessidade que viram. Segue o `Prompt — apresentação interativa em HTML` e parte do `Modelo-apresentacao-Senac.html` (núcleo, menu, celular e zoom mantidos; trocam-se slides, lista de termos, cores e funções de inicialização). Nada será construído antes da sua aprovação.
 
 ## 1. Campos do modelo
 
@@ -23,7 +23,7 @@ Versão 2.1, 03/12/2026, 0h. Capa fixa com os dois dias. Inclui o bloco de engen
 
 ## 2. Identidade visual proposta
 
-Inspirada no banner do evento (azul-noite com ciano), adaptada para projetor em fundo branco.
+Tema claro em todos os slides, inclusive a capa: fundo branco, melhor para projetor. As cores vêm do banner do evento (azul-noite e ciano), usadas em títulos e destaques, nunca como fundo.
 
 | Papel | Cor | Uso |
 |---|---|---|
@@ -34,7 +34,7 @@ Inspirada no banner do evento (azul-noite com ciano), adaptada para projetor em 
 | Caixas | `#E6ECF3` (azul) e `#E3F3F6` (ciano) | Fundos suaves |
 | Certo / errado | Verde `#2E7D32` e vermelho `#B3261E` | Só para isso |
 
-- Capa e slides de abertura de bloco em fundo azul-noite, como o banner; os demais em branco.
+- Capa e slides de abertura de bloco também em fundo branco, com título em azul-noite e um filete ciano.
 - Fonte Open Sans embutida (já vem no modelo); Courier New para prompts, código e números.
 - Selos fixos nos slides: **DEMONSTRAÇÃO** (o apresentador faz ao vivo), **SUA VEZ** (a sala faz), **ILUSTRATIVO** (simulação didática, sem dados reais), **DADOS DE 02/12/2026** (retrato real, com data).
 
