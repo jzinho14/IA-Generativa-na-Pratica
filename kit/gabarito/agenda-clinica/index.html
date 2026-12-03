@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agenda da Clínica (exemplo de aula)</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>Agenda da Clínica</h1>
+    <p class="alerta" role="note">Exemplo de aula. Use apenas <strong>nomes fictícios</strong>: não digite dados reais de pacientes.</p>
+  </header>
+
+  <main class="pagina">
+    <section class="painel" aria-labelledby="tituloNova">
+      <h2 id="tituloNova">Nova consulta</h2>
+      <form id="formulario" novalidate>
+        <label for="paciente">Paciente (nome fictício)</label>
+        <input id="paciente" type="text" maxlength="60" autocomplete="off" required>
+
+        <label for="profissional">Profissional</label>
+        <select id="profissional" required></select>
+
+        <div class="linha">
+          <div>
+            <label for="data">Data</label>
+            <input id="data" type="date" required>
+          </div>
+          <div>
+            <label for="hora">Horário</label>
+            <input id="hora" type="time" min="08:00" max="17:30" step="1800" required>
+          </div>
+          <div>
+            <label for="duracao">Duração</label>
+            <select id="duracao">
+              <option value="30">30 min</option>
+              <option value="60">60 min</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="observacao">Observação (opcional)</label>
+        <input id="observacao" type="text" maxlength="120" autocomplete="off">
+
+        <button type="submit" class="principal">Agendar</button>
+      </form>
+      <p id="aviso" class="aviso info" role="status" aria-live="polite">Preencha os campos e clique em Agendar.</p>
+    </section>
+
+    <section class="painel" aria-labelledby="tituloLista">
+      <h2 id="tituloLista">Consultas</h2>
+      <div class="filtros">
+        <div>
+          <label for="busca">Buscar</label>
+          <input id="busca" type="search" placeholder="paciente, profissional ou observação">
+        </div>
+        <div>
+          <label for="filtroData">Dia</label>
+          <input id="filtroData" type="date">
+        </div>
+        <div>
+          <label for="filtroStatus">Situação</label>
+          <select id="filtroStatus">
+            <option value="">todas</option>
+            <option value="agendada">agendada</option>
+            <option value="realizada">realizada</option>
+            <option value="cancelada">cancelada</option>
+          </select>
+        </div>
+      </div>
+      <p id="contagem" class="contagem"></p>
+      <ul id="lista" class="lista"></ul>
+      <p id="vazio" class="vazio">Nenhuma consulta para mostrar.</p>
+      <div class="rodape-acoes">
+        <button type="button" id="exemplos">Carregar exemplos</button>
+        <button type="button" id="apagar" class="perigo">Apagar tudo</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    Os dados ficam só neste navegador. <a href="testes/testes.html">Abrir a página de testes</a>
+  </footer>
+
+  <script src="js/regras.js"></script>
+  <script src="js/dados.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

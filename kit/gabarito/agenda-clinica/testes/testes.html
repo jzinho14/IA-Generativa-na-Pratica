@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Testes — Agenda da Clínica</title>
+  <style>
+    body { font: 16px/1.5 system-ui, "Segoe UI", Arial, sans-serif; margin: 0; padding: 20px; color: #1F1F1F; background: #F4F7FA; }
+    h1 { color: #0B2545; margin: 0 0 4px; }
+    #placar { font-size: 1.3rem; font-weight: 700; padding: 12px 16px; border-radius: 8px; margin: 14px 0; color: #fff; }
+    #placar.verde { background: #2E7D32; } #placar.vermelho { background: #B3261E; }
+    table { border-collapse: collapse; width: 100%; background: #fff; }
+    th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #D5DCE5; font-size: .95rem; }
+    th { color: #5A5A5A; font-size: .8rem; text-transform: uppercase; }
+    .ok td:first-child { color: #2E7D32; font-weight: 700; }
+    .falha td:first-child { color: #B3261E; font-weight: 700; }
+    .falha { background: #FBEDEC; }
+    code { font-family: "Courier New", monospace; }
+    a { color: #087F98; }
+  </style>
+</head>
+<body>
+  <h1>Relatório de testes</h1>
+  <p>Cada linha confere uma regra da agenda. <a href="../index.html">Voltar para a agenda</a></p>
+  <div id="placar">Rodando…</div>
+  <table>
+    <thead><tr><th>Resultado</th><th>Grupo</th><th>O que foi conferido</th><th>Detalhe</th></tr></thead>
+    <tbody id="linhas"></tbody>
+  </table>
+
+  <script src="../js/regras.js"></script>
+  <script src="../js/dados.js"></script>
+  <script src="testes.js"></script>
+  <script>
+    (function () {
+      var resultado = Testes.rodar(Regras, Dados);
+      var corpo = document.getElementById('linhas');
+      resultado.casos.forEach(function (c) {
+        var tr = document.createElement('tr');
+        tr.className = c.passou ? 'ok' : 'falha';
+        [c.passou ? 'passou' : 'FALHOU', c.grupo, c.nome, c.detalhe || ''].forEach(function (t) {
+          var td = document.createElement('td'); td.textContent = t; tr.appendChild(td);
+        });
+        corpo.appendChild(tr);
+      });
+      var placar = document.getElementById('placar');
+      placar.textContent = resultado.passaram + ' de ' + resultado.total + ' testes passaram' +
+        (resultado.falharam ? ' — ' + resultado.falharam + ' falharam' : '');
+      placar.className = resultado.falharam ? 'vermelho' : 'verde';
+    })();
+  </script>
+</body>
+</html>

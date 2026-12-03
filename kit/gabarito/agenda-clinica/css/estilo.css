@@ -1,0 +1,82 @@
+/* Primeiro o celular; telas largas ganham duas colunas no fim do arquivo. */
+:root {
+  --azul: #0B2545;
+  --ciano: #087F98;
+  --fundo: #F4F7FA;
+  --linha: #D5DCE5;
+  --texto: #1F1F1F;
+  --cinza: #5A5A5A;
+  --verde: #2E7D32;
+  --vermelho: #B3261E;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 16px/1.5 system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--texto);
+  background: var(--fundo);
+}
+
+.topo { background: var(--azul); color: #fff; padding: 16px; }
+.topo h1 { margin: 0 0 6px; font-size: 1.5rem; }
+.alerta { margin: 0; font-size: .9rem; background: rgba(255, 255, 255, .12); padding: 8px 10px; border-radius: 6px; }
+
+.pagina { display: grid; gap: 16px; padding: 16px; max-width: 1100px; margin: 0 auto; }
+.painel { background: #fff; border: 1px solid var(--linha); border-radius: 10px; padding: 16px; }
+.painel h2 { margin: 0 0 12px; font-size: 1.15rem; color: var(--azul); }
+
+label { display: block; font-size: .85rem; font-weight: 600; color: var(--cinza); margin: 10px 0 4px; }
+
+input, select, button {
+  font: inherit;
+  width: 100%;
+  min-height: 44px;            /* alvo confortável para o dedo */
+  padding: 8px 10px;
+  border: 1px solid var(--linha);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--texto);
+}
+
+input:focus, select:focus, button:focus-visible { outline: 3px solid var(--ciano); outline-offset: 1px; }
+
+.linha { display: grid; gap: 0 12px; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+.filtros { display: grid; gap: 0 12px; grid-template-columns: 1fr; }
+
+button { cursor: pointer; font-weight: 600; }
+button.principal { margin-top: 16px; background: var(--ciano); border-color: var(--ciano); color: #fff; }
+button.perigo { color: var(--vermelho); border-color: var(--vermelho); }
+
+.aviso { margin: 12px 0 0; padding: 10px 12px; border-radius: 8px; font-size: .95rem; border-left: 5px solid var(--linha); background: var(--fundo); }
+.aviso.ok { border-color: var(--verde); }
+.aviso.erro { border-color: var(--vermelho); color: var(--vermelho); }
+
+.contagem { font-size: .85rem; color: var(--cinza); margin: 12px 0 8px; }
+.lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+
+.consulta { display: grid; grid-template-columns: 78px 1fr; gap: 6px 12px; padding: 10px 12px; border: 1px solid var(--linha); border-left: 6px solid var(--ciano); border-radius: 8px; }
+.consulta.realizada { border-left-color: var(--verde); }
+.consulta.cancelada { border-left-color: var(--cinza); opacity: .7; }
+.consulta.cancelada .quem strong { text-decoration: line-through; }
+
+.quando strong { display: block; font-size: 1.2rem; color: var(--azul); }
+.quando span, .quem span, .quem em { display: block; font-size: .85rem; color: var(--cinza); }
+.quem strong { overflow-wrap: anywhere; }
+.acoes { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+.vazio { color: var(--cinza); text-align: center; padding: 20px 0; }
+.rodape-acoes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
+.rodape { text-align: center; font-size: .85rem; color: var(--cinza); padding: 8px 16px 24px; }
+.rodape a { color: var(--ciano); }
+
+@media (min-width: 560px) {
+  .filtros { grid-template-columns: 2fr 1fr 1fr; }
+}
+
+@media (min-width: 900px) {
+  .pagina { grid-template-columns: 380px 1fr; align-items: start; }
+  .consulta { grid-template-columns: 78px 1fr 270px; align-items: center; }
+  .acoes { grid-column: auto; }
+}

@@ -1,6 +1,6 @@
 # Roteiro slide a slide — para aprovação
 
-Versão 2.2, 03/12/2026, 0h. Capa fixa com os dois dias; tema claro em todos os slides. Inclui o bloco de engenharia de prompt, a seleção de modelo por etapa e os cartões de necessidade que viram. Segue o `Prompt — apresentação interativa em HTML` e parte do `Modelo-apresentacao-Senac.html` (núcleo, menu, celular e zoom mantidos; trocam-se slides, lista de termos, cores e funções de inicialização). Nada será construído antes da sua aprovação.
+Versão 3 (aprovada), 03/12/2026, 0h45. Ordem: confiar → escolher modelo → engenharia de prompt → agentes → conectar → cuidados → prática. Capa fixa com os dois dias; tema claro.
 
 ## 1. Campos do modelo
 
@@ -94,64 +94,64 @@ Interações marcadas com ◆ são simuladores ou animações novas. "Etapas" = 
 | 26 | Quatro hábitos | Conferir conforme o risco · pedir e abrir fontes · não conduzir a testemunha · permitir "não sei" | Etapas |
 | 27 | Conselho de IAs | Pareceres independentes → revisão anônima → síntese | ◆ Animação em 3 passos. Selo **DEMONSTRAÇÃO** (skill do conselho) |
 
-### F. De chatbot a agente (9)
+### F. Como escolher a IA e o modelo (9)
 
 | # | Título | O que aparece | Interação |
 |---|---|---|---|
-| 28 | O modelo sozinho não tem mãos | Sem ferramentas: só texto para dentro e para fora | — |
-| 29 | Ferramentas | Busca · arquivos · código · navegador · conectores | ◆ Cartões clicáveis com exemplo de saúde |
-| 30 | Busca: o resultado entra no contexto | Página → janela de contexto → resposta com fontes | Etapas animadas |
-| 31 | Contas: use a calculadora | O modelo erra conta "de cabeça" e acerta com código | **DEMONSTRAÇÃO** |
-| 32 | O ciclo do agente | Reunir contexto → agir → verificar → responder | ◆ Animação contínua com pausa em cada estado |
-| 33 | Subagentes | Um coordenador divide o trabalho entre especialistas | ◆ Diagrama clicável (cada nó mostra o papel) |
-| 34 | Humano no circuito | O bom agente pergunta quando falta dado; a pessoa pode interromper e assumir | Etapas |
-| 35 | Quanta autonomia? | Do "sugere" ao "faz e avisa" | ◆ Deslizante de autonomia: mostra o que pede aprovação |
-| 36 | Ao vivo: pesquisa em saúde | Busca no PubMed por conector, abrindo duas fontes | **DEMONSTRAÇÃO** + plano B em captura |
+| 28 | Não existe "a melhor IA" | Depende da tarefa | — |
+| 29 | Níveis de modelo | Rápido e barato · equilibrado · máximo | ◆ Três deslizantes (ambição, clareza do escopo, volume) sugerem o nível |
+| 30 | Esforço de raciocínio | O modo "pensar": quando ligar, quanto custa em tempo e tokens. Regra prática: subir o esforço antes de trocar de modelo | ◆ Alternância rápido × pensando, com tempo e tokens. **ILUSTRATIVO** |
+| 31 | Qual modelo para qual etapa | Tabela: planejar e revisar pedem modelo forte e raciocínio; gerar arquivos repetitivos e resumir pedem modelo rápido; segunda opinião pede **outro** modelo | Etapas |
+| 32 | Equivalentes entre provedores | Tabela Anthropic, OpenAI, Google, Qwen, DeepSeek; o que o plano gratuito deixa escolher | **A VERIFICAR** antes de fechar |
+| 33 | Dois tipos de ranking | Degustação às cegas × prova com gabarito | Alternância |
+| 34 | Arena | Líder por arena | ◆ Explorador com botões por arena. **DADOS DE 02/12/2026** |
+| 35 | Scale | Prova, nota, quem corrige, limite de cada ranking | ◆ Explorador filtrável (agentes, saúde, código…). **DADOS DE 02/12/2026** |
+| 36 | Margem de erro e 5 passos | Duas notas com ±: empate ou não? Depois o guia de escolha | ◆ Deslizantes das duas notas |
 
-### G. Ensinar e conectar um agente (9)
+### G. Engenharia de prompt (10)
 
-| # | Título | O que aparece | Interação |
-|---|---|---|---|
-| 37 | Instruções fixas | O "arquivo de regras": quem sou, como quero, o que nunca fazer | — |
-| 38 | Skill | Anatomia: nome, descrição, passos; carrega só quando o assunto aparece | ◆ Digitar um pedido e ver qual skill "acorda". **ILUSTRATIVO** |
-| 39 | Plugin | Uma pasta que empacota skills e conexões | Etapas |
-| 40 | API | A porta por onde programas falam com o modelo | ◆ Montar um pedido (modelo, instrução, mensagem) e ver a resposta e o custo em tokens. **ILUSTRATIVO** |
-| 41 | Ao vivo: um app que chama a API | O sistema da prática ganhando um botão "explicar em linguagem simples" | **DEMONSTRAÇÃO**; chave só na máquina do apresentador |
-| 42 | MCP | A tomada padrão entre a IA e as ferramentas | ◆ Diagrama clicável: aplicativo, cliente, servidores |
-| 43 | API × MCP | Tabela: quem usa, para quê, exemplo | — |
-| 44 | Ao vivo: modelagem 3D por conversa | Fusion comandado por MCP | **DEMONSTRAÇÃO** + vídeo de reserva |
-| 45 | Vitrine | Cartões: memória, código enxuto, revisão, navegador, design, segurança, saúde, negócio | ◆ Clicar abre o resumo e o link |
-
-### H. Como escolher a IA e o modelo (9)
+Vem logo depois da escolha do modelo e antes dos agentes, como você pediu.
 
 | # | Título | O que aparece | Interação |
 |---|---|---|---|
-| 46 | Não existe "a melhor IA" | Depende da tarefa | — |
-| 47 | Níveis de modelo | Rápido e barato · equilibrado · máximo | ◆ Três deslizantes (ambição, clareza do escopo, volume) sugerem o nível |
-| 48 | Esforço de raciocínio | O modo "pensar": quando ligar, quanto custa em tempo e tokens. Regra prática: subir o esforço antes de trocar de modelo | ◆ Alternância rápido × pensando, com tempo e tokens. **ILUSTRATIVO** |
-| 49 | Qual modelo para qual etapa | Tabela: planejar e revisar pedem modelo forte e raciocínio; gerar arquivos repetitivos e resumir pedem modelo rápido; segunda opinião pede **outro** modelo | Etapas |
-| 50 | Equivalentes entre provedores | Tabela Anthropic, OpenAI, Google, Qwen, DeepSeek; o que o plano gratuito deixa escolher | **A VERIFICAR** antes de fechar |
-| 51 | Dois tipos de ranking | Degustação às cegas × prova com gabarito | Alternância |
-| 52 | Arena | Líder por arena | ◆ Explorador com botões por arena. **DADOS DE 02/12/2026** |
-| 53 | Scale | Prova, nota, quem corrige, limite de cada ranking | ◆ Explorador filtrável (agentes, saúde, código…). **DADOS DE 02/12/2026** |
-| 54 | Margem de erro e 5 passos | Duas notas com ±: empate ou não? Depois o guia de escolha | ◆ Deslizantes das duas notas |
+| 37 | Prompt é uma especificação | O mesmo pedido, vago e bem escrito, e o que cada um devolve | Alternância. **ILUSTRATIVO** |
+| 38 | Anatomia de um bom prompt | Seis partes, cada uma com sua cor: papel e contexto · tarefa · restrições · formato de saída · exemplos · critério de pronto | ◆ Clicar numa parte mostra para que serve e um exemplo |
+| 39 | Monte o seu | Um prompt que cresce conforme as partes são ligadas, com a contagem de tokens | ◆ Chaves liga/desliga por parte; tokens contados pelo tokenizador real |
+| 40 | Cinco técnicas | Dar exemplos · separar com delimitadores · pedir o formato · dividir em etapas · mandar perguntar antes de agir | ◆ Cartões que viram: técnica na frente, antes e depois no verso |
+| 41 | Temperatura | Como o sorteio da próxima palavra muda: baixa repete, alta varia | ◆ Deslizante de temperatura redesenha as barras e sorteia frases. Conta real, palavras ilustrativas |
+| 42 | Tamanho da resposta e custo | Tokens de entrada e de saída; a conversa longa reenvia tudo a cada mensagem | ◆ Deslizantes de tamanho e de número de mensagens mostram o total de tokens. Preços **A VERIFICAR** |
+| 43 | Onde ficam esses botões | No chat: quase nenhum (você controla pelo texto do pedido). Na API e nos estúdios: temperatura, limite de resposta, esforço | Tabela. **A VERIFICAR** por provedor |
+| 44 | Gastar menos tokens | Chat novo ao mudar de assunto · pedir resposta curta · um arquivo por vez · colar só o trecho que importa · modelo menor para tarefa simples | Etapas |
+| 45 | Iterar | Pedido → resultado → crítica → pedido melhor. Pedir à própria IA que melhore o seu prompt | ◆ Animação do ciclo |
+| 46 | O caminho de volta | Depois de chegar ao resultado, pedir à IA o prompt único que o recriaria: é assim que nasce um bom prompt reutilizável | Etapas |
 
-### I. Engenharia de prompt (10)
-
-Bloco novo, colocado logo antes da prática para chegar fresco.
+### H. De chatbot a agente (9)
 
 | # | Título | O que aparece | Interação |
 |---|---|---|---|
-| 55 | Prompt é uma especificação | O mesmo pedido, vago e bem escrito, e o que cada um devolve | Alternância. **ILUSTRATIVO** |
-| 56 | Anatomia de um bom prompt | Seis partes, cada uma com sua cor: papel e contexto · tarefa · restrições · formato de saída · exemplos · critério de pronto | ◆ Clicar numa parte mostra para que serve e um exemplo |
-| 57 | Monte o seu | Um prompt que cresce conforme as partes são ligadas, com a contagem de tokens | ◆ Chaves liga/desliga por parte; tokens contados pelo tokenizador real |
-| 58 | Cinco técnicas | Dar exemplos · separar com delimitadores · pedir o formato · dividir em etapas · mandar perguntar antes de agir | ◆ Cartões que viram: técnica na frente, antes e depois no verso |
-| 59 | Temperatura | Como o sorteio da próxima palavra muda: baixa repete, alta varia | ◆ Deslizante de temperatura redesenha as barras e sorteia frases. Conta real, palavras ilustrativas |
-| 60 | Tamanho da resposta e custo | Tokens de entrada e de saída; a conversa longa reenvia tudo a cada mensagem | ◆ Deslizantes de tamanho e de número de mensagens mostram o total de tokens. Preços **A VERIFICAR** |
-| 61 | Onde ficam esses botões | No chat: quase nenhum (você controla pelo texto do pedido). Na API e nos estúdios: temperatura, limite de resposta, esforço | Tabela. **A VERIFICAR** por provedor |
-| 62 | Gastar menos tokens | Chat novo ao mudar de assunto · pedir resposta curta · um arquivo por vez · colar só o trecho que importa · modelo menor para tarefa simples | Etapas |
-| 63 | Iterar | Pedido → resultado → crítica → pedido melhor. Pedir à própria IA que melhore o seu prompt | ◆ Animação do ciclo |
-| 64 | O caminho de volta | Depois de chegar ao resultado, pedir à IA o prompt único que o recriaria: é assim que nasce um bom prompt reutilizável | Etapas |
+| 47 | O modelo sozinho não tem mãos | Sem ferramentas: só texto para dentro e para fora | — |
+| 48 | Ferramentas | Busca · arquivos · código · navegador · conectores | ◆ Cartões clicáveis com exemplo de saúde |
+| 49 | Busca: o resultado entra no contexto | Página → janela de contexto → resposta com fontes | Etapas animadas |
+| 50 | Contas: use a calculadora | O modelo erra conta "de cabeça" e acerta com código | **DEMONSTRAÇÃO** |
+| 51 | O ciclo do agente | Reunir contexto → agir → verificar → responder | ◆ Animação contínua com pausa em cada estado |
+| 52 | Subagentes | Um coordenador divide o trabalho entre especialistas | ◆ Diagrama clicável (cada nó mostra o papel) |
+| 53 | Humano no circuito | O bom agente pergunta quando falta dado; a pessoa pode interromper e assumir | Etapas |
+| 54 | Quanta autonomia? | Do "sugere" ao "faz e avisa" | ◆ Deslizante de autonomia: mostra o que pede aprovação |
+| 55 | Ao vivo: pesquisa em saúde | Busca no PubMed por conector, abrindo duas fontes | **DEMONSTRAÇÃO** + plano B em captura |
+
+### I. Ensinar e conectar um agente (9)
+
+| # | Título | O que aparece | Interação |
+|---|---|---|---|
+| 56 | Instruções fixas | O "arquivo de regras": quem sou, como quero, o que nunca fazer | — |
+| 57 | Skill | Anatomia: nome, descrição, passos; carrega só quando o assunto aparece | ◆ Digitar um pedido e ver qual skill "acorda". **ILUSTRATIVO** |
+| 58 | Plugin | Uma pasta que empacota skills e conexões | Etapas |
+| 59 | API | A porta por onde programas falam com o modelo | ◆ Montar um pedido (modelo, instrução, mensagem) e ver a resposta e o custo em tokens. **ILUSTRATIVO** |
+| 60 | Ao vivo: um app que chama a API | O sistema da prática ganhando um botão "explicar em linguagem simples" | **DEMONSTRAÇÃO**; chave só na máquina do apresentador |
+| 61 | MCP | A tomada padrão entre a IA e as ferramentas | ◆ Diagrama clicável: aplicativo, cliente, servidores |
+| 62 | API × MCP | Tabela: quem usa, para quê, exemplo | — |
+| 63 | Ao vivo: modelagem 3D por conversa | Fusion comandado por MCP | **DEMONSTRAÇÃO** + vídeo de reserva |
+| 64 | Vitrine | Cartões: memória, código enxuto, revisão, navegador, design, segurança, saúde, negócio | ◆ Clicar abre o resumo e o link |
 
 ### J. Cuidados (3)
 
@@ -163,7 +163,7 @@ Bloco novo, colocado logo antes da prática para chegar fresco.
 
 ### K. Prática: do zero ao ar (16)
 
-Cada passo é um **cartão que vira**. Na frente, a **necessidade**: o que precisa sair daquele passo, o critério de pronto, a técnica de prompt em foco e o modelo e o esforço sugeridos. A dupla escreve o próprio prompt. Só depois o apresentador vira o cartão: no verso, **o prompt que nós usamos**, com as seis partes da anatomia pintadas nas mesmas cores do slide 56, e o botão copiar.
+Cada passo é um **cartão que vira**. Na frente, a **necessidade**: o que precisa sair daquele passo, o critério de pronto, a técnica de prompt em foco e o modelo e o esforço sugeridos. A dupla escreve o próprio prompt. Só depois o apresentador vira o cartão: no verso, **o prompt que nós usamos**, com as seis partes da anatomia pintadas nas mesmas cores do slide 38, e o botão copiar.
 
 | # | Título | Frente do cartão (necessidade) | Técnica em foco | Modelo e esforço sugeridos |
 |---|---|---|---|---|
