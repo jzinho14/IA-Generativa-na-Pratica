@@ -1,6 +1,6 @@
 # Roteiro slide a slide — para aprovação
 
-Versão 2, 02/12/2026, 21h. Inclui o bloco de engenharia de prompt, a seleção de modelo por etapa e os cartões de necessidade que viram. Segue o `Prompt — apresentação interativa em HTML` e parte do `Modelo-apresentacao-Senac.html` (núcleo, menu, celular e zoom mantidos; trocam-se slides, lista de termos, cores e funções de inicialização). Nada será construído antes da sua aprovação.
+Versão 2.1, 03/12/2026, 0h. Capa fixa com os dois dias. Inclui o bloco de engenharia de prompt, a seleção de modelo por etapa e os cartões de necessidade que viram. Segue o `Prompt — apresentação interativa em HTML` e parte do `Modelo-apresentacao-Senac.html` (núcleo, menu, celular e zoom mantidos; trocam-se slides, lista de termos, cores e funções de inicialização). Nada será construído antes da sua aprovação.
 
 ## 1. Campos do modelo
 
@@ -15,12 +15,11 @@ Versão 2, 02/12/2026, 21h. Inclui o bloco de engenharia de prompt, a seleção 
 | Título | IA GENERATIVA NA PRÁTICA |
 | Subtítulo | Do chat ao agente: como funciona, como confiar e como construir com IA |
 | Disciplina / trilha | Curso gratuito · 19h às 22h |
-| Autor principal | **Dia 3:** João Henrique Teixeira (e-mail a informar). **Dia 4:** Prof. Me. Raphael Prado Ruiz |
-| Segundo autor | **Dia 3:** Prof. Dr. Jorge de O. Echeimberg |
+| Autores na capa | Os dois dias, fixos: **03/12** · Prof. Dr. Jorge de O. Echeimberg e João Henrique Teixeira · **04/12** · Prof. Me. Raphael Prado Ruiz (e-mails a informar) |
 | Logos | Espaços reservados: FMABC, NIACE, Parque Tecnológico de Santo André (CITE), Prefeitura de Santo André |
 | Símbolos | Vira **lista de termos** (token, contexto, agente, skill, MCP, API…), com tooltip, legenda e glossário |
 
-**Dois dias, um arquivo:** a capa e o slide de agradecimentos trocam de autor com `?dia=4` no endereço (ou a tecla D). O resto é igual.
+**Dois dias, um arquivo:** a capa traz os dois dias e os três nomes, fixos, como no banner do evento. Nada muda de um dia para o outro.
 
 ## 2. Identidade visual proposta
 
@@ -47,7 +46,7 @@ Interações marcadas com ◆ são simuladores ou animações novas. "Etapas" = 
 
 | # | Título | O que aparece | Interação |
 |---|---|---|---|
-| 1 | Capa | Linha do evento, marcador, título, subtítulo, autores do dia, espaços dos logos | Troca de autor por dia |
+| 1 | Capa | Linha do evento, marcador, título, subtítulo, os dois dias com seus nomes, espaços dos logos | — |
 | 2 | Objetivos | 01 entender como a IA gera texto · 02 saber quando confiar · 03 entender o que faz de uma IA um agente · 04 construir um sistema pequeno com IA | — |
 | 3 | Como usar este arquivo | Cartões das teclas (→, S termos, L legenda, G glossário, M sumário, F tela cheia), como no modelo | Tooltip de teste |
 | 4 | Para onde vamos | Seis cartões: como funciona · confiar · agentes · conectar · escolher · construir | — |
@@ -191,9 +190,9 @@ Cada passo é um **cartão que vira**. Na frente, a **necessidade**: o que preci
 |---|---|---|---|
 | 84 | Recapitulação | Quatro ideias-chave | — |
 | 85 | Para continuar | Vídeos, rankings, tokenizador, guias oficiais de prompt, repositório | Links |
-| 86 | Agradecimentos | Apoiadores e patrocinadores: espaços para os logos | Troca por dia |
+| 86 | Agradecimentos | Apoiadores e patrocinadores: espaços para os logos | — |
 | 87 | Glossário | Gerado da lista de termos | — |
-| 88 | Contato | Nomes e e-mails do dia | Troca por dia |
+| 88 | Contato | Nomes e e-mails dos dois dias | — |
 
 ## 4. A prática unificada
 
