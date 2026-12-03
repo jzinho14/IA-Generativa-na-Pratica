@@ -29,8 +29,8 @@ def vitrine_logos(rotulo, frase=''):
     Usado no oferecimento (abertura) e nos agradecimentos (fim). Entrada em sequência."""
     h, gap = 280, 280
     w1 = round(h * 2.879)
-    x1 = (1920 - (w1 + gap + h)) // 2
-    x2 = x1 + w1 + gap
+    x2 = (1920 - (w1 + gap + h)) // 2 + w1 + gap   # NIACE fica onde estava
+    x1 = (1920 - (w1 + gap + h)) // 2 - 140        # FMABC deslocado para a esquerda
     cx2 = x2 + h // 2
     corpo = (f'<div class="abs ofe ofe0" style="left:0;right:0;top:250px;text-align:center;font-size:30px;font-weight:600;letter-spacing:8px;color:var(--gray)">{rotulo}</div>'
              f'<i class="abs lgi lg-fmabc ofe ofe1" role="img" aria-label="FMABC Centro Universitário" style="left:{x1}px;top:370px;width:{w1}px;height:{h}px"></i>'
