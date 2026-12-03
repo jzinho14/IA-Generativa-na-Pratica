@@ -5,7 +5,7 @@ import re
 
 from lib import *
 import pratica
-from slides_a import logos
+from slides_a import logos, vitrine_logos
 
 RAIZ = pathlib.Path(__file__).resolve().parents[2]
 
@@ -486,14 +486,8 @@ add(SEC, 'Para continuar', vc(tbl(['O quê', 'Onde'], [
     ['O material deste curso', '[endereço do repositório ou do kit]'],
 ], cls='sm', widths=['620px', None])), nolegend=True)
 
-add(SEC, 'Agradecimentos', '''
-  <div class="abs p34" style="left:64px;top:230px;width:1790px">Obrigado a quem veio, a quem organizou e a quem apoia a Semana de Tecnologia e IA em Saúde.</div>
-  <div class="abs lbl" style="left:64px;top:400px">Realização</div>
-  <i class="abs lgi lg-fmabc" role="img" aria-label="FMABC Centro Universitário" style="left:64px;top:450px;width:547px;height:190px"></i>
-  <div class="abs lbl" style="left:720px;top:400px">Patrocínio</div>
-  <i class="abs lgi lg-niace" role="img" aria-label="NIACE, Núcleo de Inteligência Artificial e Computação em Educação, FMABC" style="left:720px;top:450px;width:190px;height:190px"></i>
-  <div class="abs small" style="left:950px;top:500px;width:800px">NIACE · Núcleo de Inteligência Artificial e Computação em Educação · FMABC</div>
-''', nolegend=True, nocenter=True, rodape=False)
+add(SEC, 'Agradecimentos', vitrine_logos('AGRADECIMENTOS', 'Obrigado a quem veio, a quem organizou e a quem apoia a Semana de Tecnologia e IA em Saúde.'),
+    nolegend=True, raw=True, rodape=False, nocenter=True)
 
 add(SEC, 'Glossário', '<div class="abs" id="glossSlide" style="left:64px;top:200px;width:1790px;columns:3;column-gap:50px;font-size:22px;line-height:1.35"></div>',
     init='glossSlide', nolegend=True, nocenter=True)

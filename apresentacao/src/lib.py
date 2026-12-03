@@ -53,6 +53,8 @@ def add(sec, title, body, tag='', init='', cls='', nolegend=False, selo=None, no
         attrs += ' data-nolegend'
     if nocenter:
         attrs += ' data-nocenter'
+    if raw and title:
+        attrs += f' data-title="{title}"'
     selos = selo if isinstance(selo, (list, tuple)) else ([selo] if selo else [])
     sel = ''.join(f'<div class="selo {s}" style="right:{64 + i * 300}px">{SELOS[s]}</div>' for i, s in enumerate(selos))
     head = '' if raw else f'<h2 class="t">{title}{(" <span class=tag>· " + tag + "</span>") if tag else ""}</h2>'

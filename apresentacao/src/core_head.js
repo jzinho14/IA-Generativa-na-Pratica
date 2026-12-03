@@ -173,7 +173,7 @@ function buildSummary(){
     $$('[id]',cl).forEach(e=>e.removeAttribute('id'));
     cl.style.cssText='transform:scale('+(TOUCH?.0833:.1667)+');transform-origin:0 0;width:1920px;height:1080px;opacity:1;visibility:visible;transition:none;pointer-events:none;background:#fff';
     box.appendChild(cl);
-    const t=$('.t',s);const title=t?t.textContent.trim():'Capa';
+    const t=$('.t',s);const title=t?t.textContent.trim():(s.dataset.title||'Capa');
     card.appendChild(box);const cap=document.createElement('div');cap.className='tcap';cap.innerHTML=`<b>${i+1}</b> ${title}`;card.appendChild(cap);
     card.onclick=()=>{$('#summary').classList.remove('show');show(i,false);};
     grid.appendChild(card);
