@@ -15,7 +15,7 @@ Versão 3 (aprovada), 03/12/2026, 0h45. Ordem: confiar → escolher modelo → e
 | Título | IA GENERATIVA NA PRÁTICA |
 | Subtítulo | Do chat ao agente: como funciona, como confiar e como construir com IA |
 | Disciplina / trilha | Curso gratuito · 19h às 22h |
-| Autores na capa | Os dois dias, fixos: **03/12** · Prof. Dr. Jorge de O. Echeimberg e João Henrique Teixeira · **04/12** · Prof. Me. Raphael Prado Ruiz (e-mails a informar) |
+| Autores na capa | Os dois dias, fixos: **03/12** · Prof. Dr. Jorge de O. Echeimberg e João Henrique Ferreira · **04/12** · Prof. Me. Raphael Prado Ruiz (e-mails a informar) |
 | Logos | Espaços reservados: FMABC, NIACE, Parque Tecnológico de Santo André (CITE), Prefeitura de Santo André |
 | Símbolos | Vira **lista de termos** (token, contexto, agente, skill, MCP, API…), com tooltip, legenda e glossário |
 

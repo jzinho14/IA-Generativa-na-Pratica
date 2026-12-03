@@ -8,7 +8,7 @@ Versão 2, 02/12/2026, 19h50. Base para montar slides, roteiro de fala e ativida
 
 - **Semana de Tecnologia e IA em Saúde**, 3 e 4 de dezembro de 2026. Realização: Centro Universitário FMABC. Apoio: Parque Tecnológico de Santo André (CITE) e Prefeitura.
 - **Curso "IA Generativa na Prática"**, gratuito, 19h às 22h, 60 vagas por turma, mesmo conteúdo nos dois dias.
-- 03/12: Prof. Dr. Jorge de O. Echeimberg e João Henrique Teixeira. 04/12: Prof. Me. Raphael Prado Ruiz.
+- 03/12: Prof. Dr. Jorge de O. Echeimberg e João Henrique Ferreira. 04/12: Prof. Me. Raphael Prado Ruiz.
 - Local: Salas de Qualificação 01A e 01B, Rua Visconde de Taunay, 70, Santo André.
 - A página do evento não traz ementa, público-alvo nem pré-requisitos.
 

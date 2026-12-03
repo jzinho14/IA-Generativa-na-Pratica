@@ -19,7 +19,7 @@ add(SEC, '', '''
   <div class="abs" style="left:53px;top:400px;width:1500px;font-size:48px;line-height:1.2;color:var(--gray)">Do chat ao agente: como funciona, como confiar e como construir com IA.</div>
   <div class="abs" style="left:63px;top:640px;font-size:34px;font-weight:700">CURSO GRATUITO · 19H ÀS 22H</div>
   <div class="abs" style="left:63px;top:710px;font-size:32px;line-height:1.5">
-    <div><b class="orange" style="display:inline-block;width:130px">03/12</b> Prof. Dr. Jorge de O. Echeimberg · João Henrique Teixeira</div>
+    <div><b class="orange" style="display:inline-block;width:130px">03/12</b> Prof. Dr. Jorge de O. Echeimberg · João Henrique Ferreira</div>
     <div><b class="orange" style="display:inline-block;width:130px">04/12</b> Prof. Me. Raphael Prado Ruiz</div>
   </div>
   <div class="abs lbl" style="left:63px;top:890px">Realização e apoio</div>

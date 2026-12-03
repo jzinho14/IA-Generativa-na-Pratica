@@ -502,7 +502,7 @@ add(SEC, 'Glossário', '<div class="abs" id="glossSlide" style="left:64px;top:20
 add(SEC, 'Contato', vc(
     '<div class="big">Dúvidas depois da aula?</div>'
     '<div class="p34" style="margin-top:40px"><b class="orange" style="display:inline-block;width:140px">03/12</b> Prof. Dr. Jorge de O. Echeimberg · [e-mail]<br>'
-    '<span style="display:inline-block;width:140px"></span> João Henrique Teixeira · [e-mail]</div>'
+    '<span style="display:inline-block;width:140px"></span> João Henrique Ferreira · [e-mail]</div>'
     '<div class="p34" style="margin-top:24px"><b class="orange" style="display:inline-block;width:140px">04/12</b> Prof. Me. Raphael Prado Ruiz · [e-mail]</div>', width=1500), nolegend=True)
 
 # kit/PROMPTS.md sai da mesma fonte dos cartões
