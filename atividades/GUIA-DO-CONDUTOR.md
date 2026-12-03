@@ -45,7 +45,7 @@ A versão do gabarito com o botão de API **não existe ainda**: é uma pendênc
 
 ## Roteiro de fala, bloco a bloco
 
-**A. Abertura.** Diga logo que a segunda metade é mão na massa e que qualquer IA serve. Peça para formarem duplas já.
+**A. Abertura.** No slide 2 (oferecimento), espere os logos entrarem antes de avançar. Diga logo que a segunda metade é mão na massa e que qualquer IA serve. Peça para formarem duplas já.
 
 **B. Por que agora.** Conte o caso do laboratório virtual em uma frase e deixe a pergunta no ar: o que separa aquilo de um chat? A resposta é o slide 9, que volta no resumo.
 
@@ -73,7 +73,7 @@ A versão do gabarito com o botão de API **não existe ainda**: é uma pendênc
 **G. Engenharia de prompt.** É o bloco do prof. Jorge.
 - Slide 39: as seis cores voltam nos cartões da prática. Vale repetir isso.
 - Slide 40: ligue as partes uma a uma e mostre os tokens subindo. Bom prompt custa mais tokens de entrada e economiza idas e vindas.
-- Slide 42: temperatura. O aviso do rodapé é importante: há fabricante que recomenda não mexer no padrão em modelos novos.
+- Slide 42: temperatura. O aviso em letra menor, embaixo do texto, é importante: há fabricante que recomenda não mexer no padrão em modelos novos.
 - Slide 43: aumente o número de mensagens e mostre a conta crescer.
 - Slide 44 tem o selo "a verificar".
 - Slide 47 prepara o passo 7 da prática.

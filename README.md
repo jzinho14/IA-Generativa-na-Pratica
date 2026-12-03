@@ -13,6 +13,7 @@ Material de preparação da palestra de 03/12/2026 (19h às 22h, Parque Tecnoló
 |---|---|
 | Dar a aula | `apresentacao/IA-Generativa-na-Pratica.html` (dois cliques; funciona sem internet) |
 | Saber como conduzir | `atividades/GUIA-DO-CONDUTOR.md` |
+| Imprimir o guia e o relatório | `impressao/` (PDF, A4); para refazer: `python3 scripts/imprimir.py` |
 | Estudar o conteúdo | `relatorio/RELATORIO-APROFUNDADO.md` |
 | Entregar as regras às duplas | `kit/REGRAS.md` |
 | Ver os prompts de cada passo | `kit/PROMPTS.md` |
