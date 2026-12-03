@@ -488,13 +488,12 @@ add(SEC, 'Para continuar', vc(tbl(['O quê', 'Onde'], [
 
 add(SEC, 'Agradecimentos', '''
   <div class="abs p34" style="left:64px;top:230px;width:1790px">Obrigado a quem veio, a quem organizou e a quem apoia a Semana de Tecnologia e IA em Saúde.</div>
-  <div class="abs lbl" style="left:64px;top:360px">Realização</div>''' + ''.join(
-    f'<div class="abs logo" style="left:{64 + i * 440}px;top:{y}px;width:400px;height:190px;font-size:28px">{n}</div>'
-    for (y, nomes) in [(400, ['FMABC'])] for i, n in enumerate(nomes)) + '''
-  <div class="abs lbl" style="left:64px;top:630px">Apoio e patrocínio</div>''' + ''.join(
-    f'<div class="abs logo" style="left:{64 + i * 440}px;top:670px;width:400px;height:190px;font-size:28px">{n}</div>'
-    for i, n in enumerate(['Parque Tecnológico<br>de Santo André (CITE)', 'Prefeitura de<br>Santo André', 'NIACE · FMABC', '[outros apoiadores]'])),
-    nolegend=True, nocenter=True)
+  <div class="abs lbl" style="left:64px;top:400px">Realização</div>
+  <i class="abs lgi lg-fmabc" role="img" aria-label="FMABC Centro Universitário" style="left:64px;top:450px;width:547px;height:190px"></i>
+  <div class="abs lbl" style="left:720px;top:400px">Patrocínio</div>
+  <i class="abs lgi lg-niace" role="img" aria-label="NIACE, Núcleo de Inteligência Artificial e Computação em Educação, FMABC" style="left:720px;top:450px;width:190px;height:190px"></i>
+  <div class="abs small" style="left:950px;top:500px;width:800px">NIACE · Núcleo de Inteligência Artificial e Computação em Educação · FMABC</div>
+''', nolegend=True, nocenter=True, rodape=False)
 
 add(SEC, 'Glossário', '<div class="abs" id="glossSlide" style="left:64px;top:200px;width:1790px;columns:3;column-gap:50px;font-size:22px;line-height:1.35"></div>',
     init='glossSlide', nolegend=True, nocenter=True)

@@ -8,7 +8,7 @@ Arquivo da aula: `apresentacao/IA-Generativa-na-Pratica.html` (dois cliques, abr
 
 - [ ] Abrir a apresentação no computador que vai ao projetor e percorrer os 89 slides uma vez.
 - [ ] **Testar os prompts do `kit/PROMPTS.md` numa conta gratuita** de pelo menos duas IAs. Ainda não foram testados; ajuste o que não funcionar em `apresentacao/src/pratica.py` e rode `python3 apresentacao/build.py`.
-- [ ] Preencher o que está entre colchetes na apresentação: endereço do kit (slide 71), endereço do formulário (slide 82), e-mails (slide 89), repositório (slide 86). Os códigos QR e os logos são espaços reservados.
+- [ ] Preencher o que está entre colchetes na apresentação: endereço do kit (slide 71), endereço do formulário (slide 82), e-mails (slide 89), repositório (slide 86). Os códigos QR são espaços reservados.
 - [ ] Criar o formulário: `formulario/criar_formulario.gs` (instruções no próprio arquivo).
 - [ ] Decidir como o `REGRAS.md` chega às duplas: link curto, pasta compartilhada ou pendrive.
 - [ ] Copiar a pasta `kit/` para um pendrive (plano B sem internet).
@@ -110,5 +110,5 @@ Se a IA de uma dupla atingir o limite de mensagens: abrir outra IA, colar o `REG
 - Prompts não testados em contas gratuitas.
 - Versão do gabarito com o botão de API para a demonstração do slide 60.
 - Tabelas com o selo "a verificar" (slides 32, 43 e 56).
-- Códigos QR, endereços, e-mails e logos.
+- Códigos QR, endereços e e-mails.
 - Passo a passo atual do GitHub Pages: o cartão do passo 8 deixa a IA guiar; confirme uma vez antes da aula.

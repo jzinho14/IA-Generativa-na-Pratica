@@ -118,3 +118,9 @@ ul.ck{font-size:31px}
 .ff .chips{position:absolute;left:36px;right:36px;bottom:64px}.ff .chip{font-size:25px}
 .fb pre.pr{font-size:26px;line-height:1.45}
 .flip .hint{font-size:22px}
+
+/* logos (imagens embutidas pelo build.py) */
+.lgi{display:block;background:center/contain no-repeat;font-style:normal}
+.rod{position:absolute;left:64px;bottom:20px;display:flex;align-items:center;gap:18px;z-index:4;pointer-events:none}
+.rod .lg-fmabc{height:46px;width:132px}.rod .lg-niace{height:46px;width:46px}
+.slide .legend{left:300px}

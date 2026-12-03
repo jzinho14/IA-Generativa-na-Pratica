@@ -42,7 +42,10 @@ def T(k, txt=None):
     return f'<i data-s="{k}">{txt or G[k][0]}</i>'
 
 
-def add(sec, title, body, tag='', init='', cls='', nolegend=False, selo=None, nocenter=False, raw=False):
+RODAPE = '<div class="rod" aria-hidden="true"><i class="lgi lg-fmabc"></i><i class="lgi lg-niace"></i></div>'
+
+
+def add(sec, title, body, tag='', init='', cls='', nolegend=False, selo=None, nocenter=False, raw=False, rodape=True):
     attrs = f' data-sec="{sec}" class="slide{" " + cls if cls else ""}"'
     if init:
         attrs += f' data-init="{init}"'
@@ -53,7 +56,8 @@ def add(sec, title, body, tag='', init='', cls='', nolegend=False, selo=None, no
     selos = selo if isinstance(selo, (list, tuple)) else ([selo] if selo else [])
     sel = ''.join(f'<div class="selo {s}" style="right:{64 + i * 300}px">{SELOS[s]}</div>' for i, s in enumerate(selos))
     head = '' if raw else f'<h2 class="t">{title}{(" <span class=tag>· " + tag + "</span>") if tag else ""}</h2>'
-    SLIDES.append(f'<section{attrs}>\n{head}{sel}\n{body}\n<div class="pg"></div>\n</section>')
+    rod = RODAPE if rodape else ''
+    SLIDES.append(f'<section{attrs}>\n{head}{sel}\n{body}\n{rod}<div class="pg"></div>\n</section>')
 
 
 def vc(inner, left=64, width=1790, style=''):

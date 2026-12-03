@@ -12,6 +12,7 @@ Fontes em apresentacao/src/:
   widgets.js                 simuladores
   slides.html, gloss.js      gerados aqui, para conferência
 """
+import base64
 import json
 import pathlib
 import re
@@ -58,12 +59,15 @@ def main():
         if s.count('<div') != s.count('</div>'):
             sys.exit(f'slide {n}: <div> desbalanceado ({s.count("<div")} abre, {s.count("</div>")} fecha)')
 
+    img_css = ''.join(
+        f'.lg-{p.stem}{{background-image:url(data:image/webp;base64,{base64.b64encode(p.read_bytes()).decode()})}}\n'
+        for p in sorted((SRC / 'img').glob('*.webp')))
     tk = (AQUI / 'demos' / 'o200k.bundle.js').read_text(encoding='utf-8')
     js = "(function(){\n'use strict';\n" + gloss + ler('core_head.js') + '\n' + ler('base.js') + '\n' + ler('widgets.js') + '\n' + ler('core_tail.js') + '})();\n'
     html = ('<!doctype html>\n<html lang="pt-BR"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
             '<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">\n'
-            '<title>IA Generativa na Prática</title>\n<style>' + ler('deck.css') + '\n' + ler('deck_extra.css') + '</style></head><body>\n'
+            '<title>IA Generativa na Prática</title>\n<style>' + ler('deck.css') + '\n' + ler('deck_extra.css') + img_css + '</style></head><body>\n'
             '<div id="vp"><div id="pan"><div id="stage">\n' + slides + '\n\n' + ler('shell_tail.html')
             + '<script>' + tk.replace('</script', '<\\/script') + '</script>\n<script>' + js + '</script></body></html>\n')
     saida = AQUI / 'IA-Generativa-na-Pratica.html'

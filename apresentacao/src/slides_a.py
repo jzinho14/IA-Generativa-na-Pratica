@@ -2,12 +2,11 @@
 confiança, escolha de modelo e engenharia de prompt."""
 from lib import *
 
-LOGOS = ['FMABC', 'NIACE', 'Parque Tecnológico<br>Santo André', 'Prefeitura de<br>Santo André']
-
-
-def logos(left, top, w=190, h=96, gap=18):
-    return ''.join(f'<div class="abs logo" style="left:{left + i * (w + gap)}px;top:{top}px;width:{w}px;height:{h}px">{n}</div>'
-                   for i, n in enumerate(LOGOS))
+def logos(left, top, h=110, gap=48):
+    """FMABC e NIACE lado a lado, com altura h."""
+    w1 = round(h * 2.879)
+    return (f'<i class="abs lgi lg-fmabc" role="img" aria-label="FMABC Centro Universitário" style="left:{left}px;top:{top}px;width:{w1}px;height:{h}px"></i>'
+            f'<i class="abs lgi lg-niace" role="img" aria-label="NIACE" style="left:{left + w1 + gap}px;top:{top}px;width:{h}px;height:{h}px"></i>')
 
 
 # ---------------- A. Abertura ----------------
@@ -22,8 +21,8 @@ add(SEC, '', '''
     <div><b class="orange" style="display:inline-block;width:130px">03/12</b> João Henrique Ferreira · Prof. Dr. Jorge de O. Echeimberg</div>
     <div><b class="orange" style="display:inline-block;width:130px">04/12</b> Prof. Me. Raphael Prado Ruiz</div>
   </div>
-  <div class="abs lbl" style="left:63px;top:890px">Realização e apoio</div>
-''' + logos(63, 930), nolegend=True, raw=True)
+  <div class="abs lbl" style="left:63px;top:880px">Realização e patrocínio</div>
+''' + logos(63, 922), nolegend=True, raw=True, rodape=False)
 
 add(SEC, 'Objetivos', vc('''
   <div style="display:grid;grid-template-columns:900px 860px;row-gap:80px">

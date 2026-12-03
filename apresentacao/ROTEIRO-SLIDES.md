@@ -16,7 +16,7 @@ Versão 3 (aprovada), 03/12/2026, 0h45. Ordem: confiar → escolher modelo → e
 | Subtítulo | Do chat ao agente: como funciona, como confiar e como construir com IA |
 | Disciplina / trilha | Curso gratuito · 19h às 22h |
 | Autores na capa | Os dois dias, fixos: **03/12** · João Henrique Ferreira e Prof. Dr. Jorge de O. Echeimberg · **04/12** · Prof. Me. Raphael Prado Ruiz (e-mails a informar) |
-| Logos | Espaços reservados: FMABC, NIACE, Parque Tecnológico de Santo André (CITE), Prefeitura de Santo André |
+| Logos | Só FMABC e NIACE, a pedido do prof. Jorge (03/12): na capa, nos agradecimentos e no rodapé de todos os outros slides |
 | Símbolos | Vira **lista de termos** (token, contexto, agente, skill, MCP, API…), com tooltip, legenda e glossário |
 
 **Dois dias, um arquivo:** a capa traz os dois dias e os três nomes, fixos, como no banner do evento. Nada muda de um dia para o outro.
@@ -46,7 +46,7 @@ Interações marcadas com ◆ são simuladores ou animações novas. "Etapas" = 
 
 | # | Título | O que aparece | Interação |
 |---|---|---|---|
-| 1 | Capa | Linha do evento, marcador, título, subtítulo, os dois dias com seus nomes, espaços dos logos | — |
+| 1 | Capa | Linha do evento, marcador, título, subtítulo, os dois dias com seus nomes, logos FMABC e NIACE | — |
 | 2 | Objetivos | 01 entender como a IA gera texto · 02 saber quando confiar · 03 entender o que faz de uma IA um agente · 04 construir um sistema pequeno com IA | — |
 | 3 | Como usar este arquivo | Cartões das teclas (→, S termos, L legenda, G glossário, M sumário, F tela cheia), como no modelo | Tooltip de teste |
 | 4 | Para onde vamos | Seis cartões: como funciona · confiar · agentes · conectar · escolher · construir | — |
@@ -190,7 +190,7 @@ Cada passo é um **cartão que vira**. Na frente, a **necessidade**: o que preci
 |---|---|---|---|
 | 84 | Recapitulação | Quatro ideias-chave | — |
 | 85 | Para continuar | Vídeos, rankings, tokenizador, guias oficiais de prompt, repositório | Links |
-| 86 | Agradecimentos | Apoiadores e patrocinadores: espaços para os logos | — |
+| 86 | Agradecimentos | Realização: FMABC · Patrocínio: NIACE | — |
 | 87 | Glossário | Gerado da lista de termos | — |
 | 88 | Contato | Nomes e e-mails dos dois dias | — |
 

@@ -34,6 +34,14 @@ CHECA = """
   const t = s.querySelector('.t'); if (t) { const tb = (t.getBoundingClientRect().bottom - st.top) / k; let top = 1e9;
     kids.forEach(e => { if (e !== t) top = Math.min(top, (e.getBoundingClientRect().top - st.top) / k); }); if (top < tb - 2) out.push('conteúdo sobre o título: ' + Math.round(top) + ' < ' + Math.round(tb));
     if (t.getBoundingClientRect().height / k > 150) out.push('título em mais de duas linhas'); }
+  const rod = s.querySelector('.rod');
+  if (rod) { const R = rod.getBoundingClientRect();
+    for (const e of s.querySelectorAll('*')) {
+      if (e.closest('.rod,.legend,.pg') || !vis(e) || e.closest('.pp:not(.on),.dl:not(.on),.cyt:not(.on),.fb')) continue;
+      if (e.children.length && !e.matches('button,input,select,textarea,.node,.logo,.lgi,.qr,td')) continue;
+      const r = e.getBoundingClientRect(); if (!r.width || !r.height) continue;
+      if (r.left < R.right + 8 && r.right > R.left && r.top < R.bottom && r.bottom > R.top - 8)
+        out.push('encosta nos logos do rodapé: ' + (e.textContent || e.className).trim().slice(0, 40)); } }
   return [...new Set(out)].slice(0, 6);
 }
 """
